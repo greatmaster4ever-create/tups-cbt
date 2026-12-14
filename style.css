@@ -7108,3 +7108,31 @@ linear-gradient(
   }
 
 }
+
+/* =========================================================
+   MOBILE SIDEBAR HANDLE - VERTICAL OPEN INSTRUCTION
+========================================================= */
+
+@media (max-width: 650px) {
+  .sidebar-handle {
+    width: 42px;
+    height: 150px;
+    gap: 8px;
+    padding: 10px 6px;
+  }
+
+  .sidebar-handle-label {
+    display: inline-block;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1.15;
+    white-space: nowrap;
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+  }
+
+  .sidebar-handle > i {
+    flex: 0 0 auto;
+  }
+}
