@@ -979,7 +979,12 @@ const pages = {
 
         <div class="developer-photo">
 
-          <i class="fa-solid fa-user"></i>
+          <img
+            src="images/Obaino.webp"
+            alt="Kelvin Obi"
+            loading="lazy"
+            decoding="async"
+          >
 
         </div>
 
