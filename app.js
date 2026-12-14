@@ -95,36 +95,31 @@ const pages = {
 </div>
 
 
-   <!--
-<div
+   <div
   class="home-promo-slide"
   data-promo-slide="1"
 >
-  <div class="home-promo-placeholder">
-    <span>TUPS TECHNOLOGIES</span>
-    <h2>Smart Technology for Modern Schools</h2>
-    <p>
-      Promotional content placeholder.
-    </p>
-  </div>
+  <img
+    class="home-promo-image"
+    src="images/home-real-exam.webp"
+    alt="TUPS CBT examination room showing a candidate answering questions"
+    loading="lazy"
+    decoding="async"
+  >
 </div>
--->
 
-
-<!--
 <div
   class="home-promo-slide"
   data-promo-slide="2"
 >
-  <div class="home-promo-placeholder">
-    <span>TUPS SCHOOL MANAGEMENT</span>
-    <h2>One Platform. Smarter School Management.</h2>
-    <p>
-      Promotional content placeholder.
-    </p>
-  </div>
+  <img
+    class="home-promo-image"
+    src="images/home-cbt.webp"
+    alt="TUPS CBT student login portal"
+    loading="lazy"
+    decoding="async"
+  >
 </div>
--->
     <div class="home-promo-dots">
 
       <button
