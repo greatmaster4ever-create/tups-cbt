@@ -3698,9 +3698,8 @@ if (cbtPortalButton) {
       }
 
 
-      alert(
-        "TUP CBT Portal link will be connected when the CBT website is ready."
-      );
+      window.location.href =
+        "https://cbt.tupstechnologies.com";
 
     }
   );
