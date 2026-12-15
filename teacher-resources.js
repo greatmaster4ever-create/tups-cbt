@@ -123,7 +123,6 @@ export async function loadTeacherResources(buttonLabel) {
       '<div class="tr-heading"><h2>Teacher Resources</h2><p>Browse teaching and learning materials from the TUPS Teacher Resources Library.</p></div>' +
       '<form class="tr-filters" id="tr-filter-form">' +
       '<div class="tr-field"><label for="tr-search">Search resources</label><input id="tr-search" name="search" type="search" placeholder="Search title, topic or keyword"></div>' +
-      '<div class="tr-field"><label for="tr-level">Education level</label><select id="tr-level" name="level">' + trOptionsHtml(["Nursery","Primary","JSS","SSS"],"All levels","") + '</select></div>' +
       '<div class="tr-field"><label for="tr-subject">Subject</label><select id="tr-subject" name="subject">' + trOptionsHtml(trOptions.subjects,"All subjects","") + '</select></div>' +
       classField +
       '<div class="tr-field"><label for="tr-term">Term</label><select id="tr-term" name="term">' + trOptionsHtml(trOptions.terms,"All terms","") + '</select></div>' +
@@ -145,7 +144,7 @@ export async function loadTeacherResources(buttonLabel) {
       page = nextPage;
       const formData = new FormData(form);
       const params = {action:"list",page:String(page),limit:"12"};
-      ["search","level","class","subject","term","type"].forEach(function(key) {
+      ["search","class","subject","term","type"].forEach(function(key) {
         const value = String(formData.get(key) || "").trim();
         if (value) params[key] = value;
       });
