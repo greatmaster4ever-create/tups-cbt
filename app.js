@@ -2586,7 +2586,8 @@ document.addEventListener(
 if (
   hubName !== "news" &&
   hubName !== "gist" &&
-  hubName !== "timetable"
+  hubName !== "timetable" &&
+  hubName !== "teacher-resources"
 ) return;
 
     event.preventDefault();
@@ -2627,10 +2628,24 @@ if (hubName === "timetable") {
 
 }
 
+if (hubName === "teacher-resources") {
+
+  const module =
+    await import(
+      "./teacher-resources.js"
+    );
+
+  module.loadTeacherResources(
+    hubButton.textContent
+  );
+
+}
+
+
     } catch (error) {
 
       console.error(
-        "TUPS Education News failed to load:",
+        "TUPS Education Hub module failed to load:",
         error
       );
 
