@@ -221,40 +221,60 @@ function getPublishedResources_(params) {
 ========================================================= */
 
 function getResourceOptions_() {
-
   return {
     success: true,
-    subjects: readOptionSheet_(TR_CONFIG.SUBJECTS_SHEET),
-    classes: readOptionSheet_(TR_CONFIG.CLASSES_SHEET),
-    categories: readOptionSheet_(TR_CONFIG.CATEGORIES_SHEET),
-    terms: [
-      "First Term",
-      "Second Term",
-      "Third Term"
-    ]
+    educationLevels: readOptionSheetColumn_(TR_CONFIG.SUBJECTS_SHEET, ["Education Level"]),
+    subjects: readOptionSheetColumn_(TR_CONFIG.SUBJECTS_SHEET, ["Subject"]),
+    classes: readOptionSheetColumn_(TR_CONFIG.CLASSES_SHEET, ["Class"]),
+    categories: readOptionSheetColumn_(TR_CONFIG.CATEGORIES_SHEET, ["Resource Type", "Category"]),
+    terms: ["First Term", "Second Term", "Third Term"]
   };
 }
 
+/**
+ * Reads values by their header name instead of assuming that the first
+ * column contains the requested option. This supports the live catalogue
+ * layout: Education Level | Subject | Active and Education Level | Class | Active.
+ */
+function readOptionSheetColumn_(sheetName, preferredHeaders) {
+  const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(sheetName);
+  if (!sheet || sheet.getLastRow() < 2 || sheet.getLastColumn() < 1) return [];
 
-function readOptionSheet_(sheetName) {
+  const values = sheet.getDataRange().getDisplayValues();
+  const headers = values[0].map(function(value) {
+    return String(value || "").trim().toLowerCase();
+  });
 
-  const sheet = SpreadsheetApp
-    .getActiveSpreadsheet()
-    .getSheetByName(sheetName);
+  let valueIndex = -1;
+  for (let i = 0; i < preferredHeaders.length; i++) {
+    valueIndex = headers.indexOf(String(preferredHeaders[i]).toLowerCase());
+    if (valueIndex !== -1) break;
+  }
+  if (valueIndex === -1) valueIndex = 0;
 
-  if (!sheet || sheet.getLastRow() < 2) {
-    return [];
+  const activeIndex = headers.indexOf("active");
+  const seen = {};
+  const output = [];
+
+  for (let r = 1; r < values.length; r++) {
+    const value = String(values[r][valueIndex] || "").trim();
+    if (!value) continue;
+
+    if (activeIndex !== -1) {
+      const active = String(values[r][activeIndex] || "").trim().toLowerCase();
+      if (["false", "no", "inactive", "0"].includes(active)) continue;
+    }
+
+    const key = value.toLowerCase();
+    if (!seen[key]) {
+      seen[key] = true;
+      output.push(value);
+    }
   }
 
-  const values = sheet
-    .getRange(2, 1, sheet.getLastRow() - 1, 1)
-    .getDisplayValues();
-
-  return values
-    .map(function(row) {
-      return String(row[0] || "").trim();
-    })
-    .filter(Boolean);
+  return output.sort(function(a, b) {
+    return a.localeCompare(b);
+  });
 }
 
 
