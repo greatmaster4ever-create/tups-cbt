@@ -124,7 +124,7 @@ export async function loadTeacherResources(buttonLabel) {
 
     const sourceHubHtml =
       '<section class="tr-source-panel">' +
-      '<h3>Trusted Nigerian Education Portals</h3>' +
+      '<h3>External Learning and Curriculum Portals</h3>' +
       '<p>Use these portals to find curriculum-related materials while the TUPS library is being populated. Some providers require teacher registration or sign-in. Follow each provider’s access and copyright terms.</p>' +
       '<div class="tr-source-grid">' +
       '<a class="tr-source-card" href="https://elearn.education.gov.ng/" target="_blank" rel="noopener noreferrer"><strong>Federal Ministry of Education eLearn</strong><span>Curriculum-aligned lesson plans, courses, practice questions, videos and other learning materials.</span></a>' +
