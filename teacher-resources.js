@@ -50,6 +50,7 @@ function trStyles() {
   style.textContent =
     ".tr-page{max-width:1200px;margin:0 auto;padding:8px 0 30px}" +
     ".tr-heading{margin-bottom:18px}.tr-heading h2{margin:0 0 8px}.tr-heading p{line-height:1.6;margin:0}" +
+    ".tr-source-panel{margin:16px 0 20px;padding:16px;border:1px solid #dbeafe;border-radius:12px;background:#f8fbff}.tr-source-panel h3{margin:0 0 6px;color:#172554}.tr-source-panel>p{margin:0 0 12px;color:#475569;font-size:13px;line-height:1.5}.tr-source-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}.tr-source-card{display:block;padding:12px;border:1px solid #dbeafe;border-radius:9px;background:#fff;text-decoration:none!important;color:#172554!important}.tr-source-card strong{display:block;margin-bottom:5px}.tr-source-card span{display:block;color:#475569;font-size:12px;line-height:1.45}" +
     ".tr-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;padding:16px;margin:18px 0;border:1px solid #e2e8f0;border-radius:12px;background:#fff}" +
     ".tr-field{display:flex;flex-direction:column;gap:6px;min-width:0}.tr-field label{font-size:13px;font-weight:700;color:#263247}" +
     ".tr-field input,.tr-field select{width:100%;min-height:42px;padding:9px;border:1px solid #cbd5e1;border-radius:8px;background:#fff;color:#172033;font:inherit}" +
@@ -114,6 +115,25 @@ export async function loadTeacherResources(buttonLabel) {
     }
     if (token !== trViewToken) return;
 
+    const levelOptions = Array.isArray(trOptions.educationLevels) && trOptions.educationLevels.length
+      ? trOptions.educationLevels
+      : ["Nursery", "Primary", "JSS", "SSS"];
+    const levelField =
+      '<div class="tr-field"><label for="tr-level">Education level</label><select id="tr-level" name="level">' +
+      trOptionsHtml(levelOptions, "All levels", "") + '</select></div>';
+
+    const sourceHubHtml =
+      '<section class="tr-source-panel">' +
+      '<h3>External Learning and Curriculum Portals</h3>' +
+      '<p>Use these portals to find curriculum-related materials while the TUPS library is being populated. Some providers require teacher registration or sign-in. Follow each provider’s access and copyright terms.</p>' +
+      '<div class="tr-source-grid">' +
+      '<a class="tr-source-card" href="https://elearn.education.gov.ng/" target="_blank" rel="noopener noreferrer"><strong>Federal Ministry of Education eLearn</strong><span>Curriculum-aligned lesson plans, courses, practice questions, videos and other learning materials.</span></a>' +
+      '<a class="tr-source-card" href="https://resources.trcn.gov.ng/" target="_blank" rel="noopener noreferrer"><strong>TRCN Lesson Resources</strong><span>Lesson notes searchable by subject, grade and term; for registered teachers.</span></a>' +
+      '<a class="tr-source-card" href="https://nlp.education.gov.ng/secondaryeducation.html" target="_blank" rel="noopener noreferrer"><strong>Nigeria Learning Passport</strong><span>Junior and Senior Secondary subject learning content and supplementary resources.</span></a>' +
+      '<a class="tr-source-card" href="https://nerdc.gov.ng/content_manager/new_curriculum_home.html" target="_blank" rel="noopener noreferrer"><strong>NERDC Curriculum</strong><span>Official Nigerian curriculum documents for checking subject and class alignment.</span></a>' +
+      '<a class="tr-source-card" href="https://ng.siyavula.com/read" target="_blank" rel="noopener noreferrer"><strong>Siyavula Nigeria</strong><span>Openly licensed JSS 1–3 Mathematics textbooks; check the licence on each version.</span></a>' +
+      '</div></section>';
+
     const classField = Array.isArray(trOptions.classes) && trOptions.classes.length
       ? '<div class="tr-field"><label for="tr-class">Class</label><select id="tr-class" name="class">' + trOptionsHtml(trOptions.classes,"All classes","") + '</select></div>'
       : "";
@@ -121,8 +141,11 @@ export async function loadTeacherResources(buttonLabel) {
     area.innerHTML =
       '<section class="content-page tr-page">' +
       '<div class="tr-heading"><h2>Teacher Resources</h2><p>Browse teaching and learning materials from the TUPS Teacher Resources Library.</p></div>' +
+      sourceHubHtml +
+
       '<form class="tr-filters" id="tr-filter-form">' +
       '<div class="tr-field"><label for="tr-search">Search resources</label><input id="tr-search" name="search" type="search" placeholder="Search title, topic or keyword"></div>' +
+      levelField +
       '<div class="tr-field"><label for="tr-subject">Subject</label><select id="tr-subject" name="subject">' + trOptionsHtml(trOptions.subjects,"All subjects","") + '</select></div>' +
       classField +
       '<div class="tr-field"><label for="tr-term">Term</label><select id="tr-term" name="term">' + trOptionsHtml(trOptions.terms,"All terms","") + '</select></div>' +
@@ -144,7 +167,7 @@ export async function loadTeacherResources(buttonLabel) {
       page = nextPage;
       const formData = new FormData(form);
       const params = {action:"list",page:String(page),limit:"12"};
-      ["search","class","subject","term","type"].forEach(function(key) {
+      ["search","level","class","subject","term","type"].forEach(function(key) {
         const value = String(formData.get(key) || "").trim();
         if (value) params[key] = value;
       });
