@@ -132,6 +132,14 @@ export async function loadTeacherResources(buttonLabel) {
       '<a class="tr-source-card" href="https://nlp.education.gov.ng/secondaryeducation.html" target="_blank" rel="noopener noreferrer"><strong>Nigeria Learning Passport</strong><span>Junior and Senior Secondary subject learning content and supplementary resources.</span></a>' +
       '<a class="tr-source-card" href="https://nerdc.gov.ng/content_manager/new_curriculum_home.html" target="_blank" rel="noopener noreferrer"><strong>NERDC Curriculum</strong><span>Official Nigerian curriculum documents for checking subject and class alignment.</span></a>' +
       '<a class="tr-source-card" href="https://ng.siyavula.com/read" target="_blank" rel="noopener noreferrer"><strong>Siyavula Nigeria</strong><span>Openly licensed JSS 1–3 Mathematics textbooks; check the licence on each version.</span></a>' +
+      '</div>' +
+      '<h3>International Open Education Portals</h3>' +
+      '<p>Explore additional teaching materials and open textbooks from international providers. These collections may include higher-education content; select materials suitable for your learners and check each item’s licence before copying, adapting or redistributing it.</p>' +
+      '<div class="tr-source-grid">' +
+      '<a class="tr-source-card" href="https://collection.bccampus.ca/" target="_blank" rel="noopener noreferrer"><strong>BCcampus Open Collection (Canada)</strong><span>Open textbooks, course packs, lesson plans, assessments and teaching materials. Check each item’s Creative Commons licence and attribution requirements.</span></a>' +
+      '<a class="tr-source-card" href="https://libretexts.org/" target="_blank" rel="noopener noreferrer"><strong>LibreTexts (United States)</strong><span>Open educational textbooks and learning materials across science, mathematics, humanities and other subjects. The licence is shown on each resource page.</span></a>' +
+      '<a class="tr-source-card" href="https://www.oercommons.org/" target="_blank" rel="noopener noreferrer"><strong>OER Commons (International)</strong><span>Searchable teaching and learning resources with item-level usage-rights labels. Check the specific licence before reuse.</span></a>' +
+      '<a class="tr-source-card" href="https://open.umn.edu/opentextbooks/" target="_blank" rel="noopener noreferrer"><strong>Open Textbook Library (United States)</strong><span>Open textbooks across many subjects. Review the individual book’s licence and suitability for Nigerian classes.</span></a>' +
       '</div></section>';
 
     const classField = Array.isArray(trOptions.classes) && trOptions.classes.length
