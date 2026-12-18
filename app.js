@@ -2632,7 +2632,7 @@ if (hubName === "teacher-resources") {
 
   const module =
     await import(
-      "./teacher-resources.js"
+      "./teacher-resources.js?v=20261218-international-portals"
     );
 
   module.loadTeacherResources(
