@@ -2510,6 +2510,28 @@ const SEO_ROUTE_CONFIG = {
     "path": "/contact/",
     "title": "Contact TUPS Technologies | Get in Touch",
     "description": "Contact TUPS Technologies about school management software, computer-based testing, school publicity, website design and other digital services."
+  },
+  "school-management": {
+    "path": "/services/school-management/",
+    "title": "TUPS School Management App | TUPS Technologies",
+    "description": "Explore TUPS School Management App, a digital platform designed to help schools manage administrative, academic and communication activities, including student information, attendance, fees and results.",
+    "image": "/images/mobile.jpg"
+  },
+  "web-design": {
+    "path": "/services/web-design/",
+    "title": "Website Design & Development | TUPS Technologies",
+    "description": "TUPS Technologies designs modern, responsive websites for schools, businesses, organisations and personal brands."
+  },
+  "graphics-design": {
+    "path": "/services/graphics-design/",
+    "title": "Graphics Design Services | TUPS Technologies",
+    "description": "Explore professional visual design services from TUPS Technologies, including branding, flyers, posters and custom graphics for schools, businesses and organisations."
+  },
+  "content-creation": {
+    "path": "/services/content-creation/",
+    "title": "Digital Content Creation | TUPS Technologies",
+    "description": "TUPS Technologies creates visual, written and social media content to help organisations communicate their message effectively.",
+    "image": "/images/announcement.jpg"
   }
 };
 function getPageFromLocation(){
