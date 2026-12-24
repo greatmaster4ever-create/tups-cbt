@@ -172,9 +172,9 @@ const pages = {
             OUR PARTNER SCHOOLS
           </span>
 
-          <h2>
+          <h1>
             Partner School's Activities &amp; Publicity
-          </h2>
+          </h1>
 
           <p>
             Discover activities, events and special moments
@@ -953,13 +953,27 @@ const pages = {
      ABOUT
   ======================================================== */
 
+  services: `
+<section class="content-page">
+  <h1>Our Services</h1>
+  <p>TUPS Technologies provides practical school technology and digital services that help educational institutions, organisations and businesses manage operations, communicate effectively and build their online presence.</p>
+  <div class="content-grid">
+    <article class="content-card"><div class="card-icon"><i class="fa-solid fa-school"></i></div><h3>School Management Software</h3><p>A digital school management platform designed to support administration, academic records, results, communication and day-to-day school operations.</p><p><a href="https://www.tupstechnologies.com" target="_blank" rel="noopener">Visit the School Management platform</a></p></article>
+    <article class="content-card"><div class="card-icon"><i class="fa-solid fa-laptop-code"></i></div><h3>Computer-Based Testing</h3><p>TUPS CBT provides schools with a dedicated environment for creating and conducting computer-based examinations.</p><button class="cta-button" data-page-action="cbt" type="button">Explore TUPS CBT</button></article>
+    <article class="content-card"><div class="card-icon"><i class="fa-solid fa-bullhorn"></i></div><h3>School Advertising</h3><p>Promote school activities, announcements, events and achievements through TUPS school publicity and advertising opportunities.</p><button class="cta-button" data-page-action="advertisements" type="button">Explore Advertising</button></article>
+    <article class="content-card"><div class="card-icon"><i class="fa-solid fa-globe"></i></div><h3>Website Design and Development</h3><p>Website design and development services for schools, businesses and organisations that need a professional online presence.</p><button class="cta-button" data-page-action="contact" type="button">Discuss a Website</button></article>
+    <article class="content-card"><div class="card-icon"><i class="fa-solid fa-pen-nib"></i></div><h3>Graphics Design</h3><p>Creative graphics and visual communication for school publicity, announcements, campaigns and business communication.</p><button class="cta-button" data-page-action="contact" type="button">Request Graphics Design</button></article>
+    <article class="content-card"><div class="card-icon"><i class="fa-solid fa-photo-film"></i></div><h3>Digital Content Creation</h3><p>Digital content and promotional materials to help schools and organisations communicate their activities and services.</p><button class="cta-button" data-page-action="contact" type="button">Discuss Content Creation</button></article>
+  </div>
+</section>`,
+
   about: `
 
     <section class="content-page">
 
-      <h2>
+      <h1>
         About Us
-      </h2>
+      </h1>
 
       <p>
         TUPS Technologies is a technology and
@@ -1079,9 +1093,9 @@ const pages = {
 
     <section class="content-page">
 
-      <h2>
+      <h1>
         TUPS School Management App
-      </h2>
+      </h1>
 
       <p>
         TUPS School Management is a digital
@@ -1561,9 +1575,9 @@ const pages = {
 
     <section class="content-page">
 
-      <h2>
+      <h1>
         TUPS CBT
-      </h2>
+      </h1>
 
       <p>
         TUP CBT is our dedicated Computer Based
@@ -1685,9 +1699,9 @@ const pages = {
 
     <section class="content-page">
 
-      <h2>
+      <h1>
         Client Schools Advertisements
-      </h2>
+      </h1>
 
       <p>
         TUPS provides digital advertising
@@ -1770,9 +1784,9 @@ const pages = {
 
     <section class="content-page">
 
-      <h2>
+      <h1>
         Web Design
-      </h2>
+      </h1>
 
       <p>
         We design modern websites for schools,
@@ -1854,9 +1868,9 @@ const pages = {
 
     <section class="content-page">
 
-      <h2>
+      <h1>
         Graphics Design
-      </h2>
+      </h1>
 
       <p>
         Professional visual designs for
@@ -1937,9 +1951,9 @@ const pages = {
 
     <section class="content-page">
 
-      <h2>
+      <h1>
         Content Creation
-      </h2>
+      </h1>
 
       <p>
         We create digital content that helps
@@ -2020,9 +2034,9 @@ const pages = {
 
     <section class="content-page">
 
-      <h2>
+      <h1>
         Contact Us
-      </h2>
+      </h1>
 
       <p>
         Have a question, need a service or want
@@ -2142,9 +2156,9 @@ const pages = {
 
     <section class="content-page">
 
-      <h2>
+      <h1>
         Frequently Asked Questions
-      </h2>
+      </h1>
 
       <p>
         Find answers to common questions about
@@ -2453,36 +2467,113 @@ const schools = {
    LOAD PAGE
 ========================================================= */
 
-function loadPage(pageName) {
 
-
-  if (!pages[pageName]) {
-
-    pageName = "home";
-
+/* =========================================================
+   SEO-FRIENDLY PAGE ROUTING
+========================================================= */
+const SEO_ROUTE_CONFIG = {
+  "home": {
+    "path": "/",
+    "title": "TUPS Technologies | School Management, CBT & Digital Services",
+    "description": "TUPS Technologies provides school management software, computer-based testing, school advertising, website design and digital services.",
+    "image": "/images/home-real-exam.webp"
+  },
+  "about": {
+    "path": "/about/",
+    "title": "About TUPS Technologies | School Technology Solutions",
+    "description": "Learn about TUPS Technologies, our work in school technology, digital solutions and the team building practical tools for schools and organisations.",
+    "image": "/images/Obaino.webp"
+  },
+  "services": {
+    "path": "/services/",
+    "title": "Our Services | TUPS Technologies",
+    "description": "Explore TUPS school management software, computer-based testing, school advertising, website design, graphics design and digital content services."
+  },
+  "cbt": {
+    "path": "/cbt/",
+    "title": "TUPS CBT | Computer-Based Testing for Schools",
+    "description": "Discover TUPS CBT, a computer-based testing platform developed by TUPS Technologies to help schools conduct structured online examinations.",
+    "image": "/images/home-cbt.webp"
+  },
+  "advertisements": {
+    "path": "/advertisements/",
+    "title": "School Advertising & Publicity | TUPS Technologies",
+    "description": "Showcase school activities, events, announcements and achievements through TUPS Technologies school advertising and publicity services.",
+    "image": "/images/lbis_admission.jpg"
+  },
+  "faqs": {
+    "path": "/faqs/",
+    "title": "Frequently Asked Questions | TUPS Technologies",
+    "description": "Find answers to common questions about TUPS school management software, TUPS CBT, school advertising and digital services."
+  },
+  "contact": {
+    "path": "/contact/",
+    "title": "Contact TUPS Technologies | Get in Touch",
+    "description": "Contact TUPS Technologies about school management software, computer-based testing, school publicity, website design and other digital services."
+  },
+  "school-management": {
+    "path": "/services/school-management/",
+    "title": "TUPS School Management App | TUPS Technologies",
+    "description": "Explore TUPS School Management App, a digital platform designed to help schools manage administrative, academic and communication activities, including student information, attendance, fees and results.",
+    "image": "/images/mobile.jpg"
+  },
+  "web-design": {
+    "path": "/services/web-design/",
+    "title": "Website Design & Development | TUPS Technologies",
+    "description": "TUPS Technologies designs modern, responsive websites for schools, businesses, organisations and personal brands."
+  },
+  "graphics-design": {
+    "path": "/services/graphics-design/",
+    "title": "Graphics Design Services | TUPS Technologies",
+    "description": "Explore professional visual design services from TUPS Technologies, including branding, flyers, posters and custom graphics for schools, businesses and organisations."
+  },
+  "content-creation": {
+    "path": "/services/content-creation/",
+    "title": "Digital Content Creation | TUPS Technologies",
+    "description": "TUPS Technologies creates visual, written and social media content to help organisations communicate their message effectively.",
+    "image": "/images/announcement.jpg"
   }
-
-
-  contentArea.innerHTML =
-    pages[pageName];
-
-
-  updateNavigation(pageName);
-
-
-  window.scrollTo({
-
-    top: 0,
-
-    behavior: "smooth"
-
-  });
-
-
-  initializePageFeatures();
-
+};
+function getPageFromLocation(){
+ const parts=window.location.pathname.split("/").filter(Boolean);
+ const pathname=parts.length?"/"+parts.join("/")+"/":"/";
+ return Object.keys(SEO_ROUTE_CONFIG).find(key=>SEO_ROUTE_CONFIG[key].path===pathname)||"home";
 }
-
+function updatePageMetadata(pageName){
+ const config=SEO_ROUTE_CONFIG[pageName]||SEO_ROUTE_CONFIG.home;
+ document.title=config.title;
+ let description=document.querySelector('meta[name="description"]');
+ if(!description){description=document.createElement("meta");description.name="description";document.head.appendChild(description);}
+ description.setAttribute("content",config.description);
+ let canonical=document.querySelector('link[rel="canonical"]');
+ if(!canonical){canonical=document.createElement("link");canonical.rel="canonical";document.head.appendChild(canonical);}
+ canonical.href="https://info.tupstechnologies.com"+config.path;
+ const imageUrl="https://info.tupstechnologies.com"+(config.image||"/images/tups-logo-transparent.png");
+ const tags=[
+  ["property","og:title",config.title],["property","og:description",config.description],
+  ["property","og:url","https://info.tupstechnologies.com"+config.path],["property","og:type","website"],
+  ["property","og:site_name","TUPS Technologies"],["property","og:image",imageUrl],
+  ["name","twitter:card","summary_large_image"],["name","twitter:title",config.title],
+  ["name","twitter:description",config.description],["name","twitter:image",imageUrl]
+ ];
+ tags.forEach(([attribute,key,value])=>{
+  let tag=document.querySelector('meta['+attribute+'="'+key+'"]');
+  if(!tag){tag=document.createElement("meta");tag.setAttribute(attribute,key);document.head.appendChild(tag);}
+  tag.setAttribute("content",value);
+ });
+}
+function loadPage(pageName, options = {}) {
+  if (!pages[pageName]) pageName = "home";
+  contentArea.innerHTML = pages[pageName];
+  updateNavigation(pageName);
+  updatePageMetadata(pageName);
+  const route = SEO_ROUTE_CONFIG[pageName];
+  if (route && options.updateHistory !== false && window.location.pathname !== route.path) {
+    window.history.pushState({ tupsPage: pageName }, "", route.path);
+  }
+  if (options.scroll !== false) window.scrollTo({ top: 0, behavior: "smooth" });
+  initializePageFeatures();
+}
 
 
 /* =========================================================
@@ -4886,4 +4977,5 @@ document.addEventListener("click", function (event) {
    INITIAL PAGE
 ========================================================= */
 
-loadPage("home");
+window.addEventListener("popstate",function(){loadPage(getPageFromLocation(),{updateHistory:false,scroll:false});});
+loadPage(getPageFromLocation(),{updateHistory:false,scroll:false});
