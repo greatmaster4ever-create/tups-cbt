@@ -172,9 +172,9 @@ const pages = {
             OUR PARTNER SCHOOLS
           </span>
 
-          <h2>
+          <h1>
             Partner School's Activities &amp; Publicity
-          </h2>
+          </h1>
 
           <p>
             Discover activities, events and special moments
@@ -955,7 +955,7 @@ const pages = {
 
   services: `
 <section class="content-page">
-  <h2>Our Services</h2>
+  <h1>Our Services</h1>
   <p>TUPS Technologies provides practical school technology and digital services that help educational institutions, organisations and businesses manage operations, communicate effectively and build their online presence.</p>
   <div class="content-grid">
     <article class="content-card"><div class="card-icon"><i class="fa-solid fa-school"></i></div><h3>School Management Software</h3><p>A digital school management platform designed to support administration, academic records, results, communication and day-to-day school operations.</p><p><a href="https://www.tupstechnologies.com" target="_blank" rel="noopener">Visit the School Management platform</a></p></article>
@@ -971,9 +971,9 @@ const pages = {
 
     <section class="content-page">
 
-      <h2>
+      <h1>
         About Us
-      </h2>
+      </h1>
 
       <p>
         TUPS Technologies is a technology and
@@ -1093,9 +1093,9 @@ const pages = {
 
     <section class="content-page">
 
-      <h2>
+      <h1>
         TUPS School Management App
-      </h2>
+      </h1>
 
       <p>
         TUPS School Management is a digital
@@ -1575,9 +1575,9 @@ const pages = {
 
     <section class="content-page">
 
-      <h2>
+      <h1>
         TUPS CBT
-      </h2>
+      </h1>
 
       <p>
         TUP CBT is our dedicated Computer Based
@@ -1699,9 +1699,9 @@ const pages = {
 
     <section class="content-page">
 
-      <h2>
+      <h1>
         Client Schools Advertisements
-      </h2>
+      </h1>
 
       <p>
         TUPS provides digital advertising
@@ -1784,9 +1784,9 @@ const pages = {
 
     <section class="content-page">
 
-      <h2>
+      <h1>
         Web Design
-      </h2>
+      </h1>
 
       <p>
         We design modern websites for schools,
@@ -1868,9 +1868,9 @@ const pages = {
 
     <section class="content-page">
 
-      <h2>
+      <h1>
         Graphics Design
-      </h2>
+      </h1>
 
       <p>
         Professional visual designs for
@@ -1951,9 +1951,9 @@ const pages = {
 
     <section class="content-page">
 
-      <h2>
+      <h1>
         Content Creation
-      </h2>
+      </h1>
 
       <p>
         We create digital content that helps
@@ -2034,9 +2034,9 @@ const pages = {
 
     <section class="content-page">
 
-      <h2>
+      <h1>
         Contact Us
-      </h2>
+      </h1>
 
       <p>
         Have a question, need a service or want
@@ -2156,9 +2156,9 @@ const pages = {
 
     <section class="content-page">
 
-      <h2>
+      <h1>
         Frequently Asked Questions
-      </h2>
+      </h1>
 
       <p>
         Find answers to common questions about
