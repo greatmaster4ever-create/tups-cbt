@@ -1745,6 +1745,7 @@ a {
 
 }
 
+.content-page h1,
 .content-page h2 {
 
   font-size: 32px;
@@ -1757,6 +1758,8 @@ a {
 
 }
 
+.content-page h1::after,
+.content-page h1,
 .content-page h2::after {
 
   content: "";
@@ -4944,6 +4947,7 @@ linear-gradient(
   text-transform: uppercase;
 }
 
+.partner-carousel-heading h1,
 .partner-carousel-heading h2 {
   margin: 0;
   color: #ffffff;
@@ -5210,7 +5214,8 @@ linear-gradient(
     margin-bottom: 20px;
   }
 
-  .partner-carousel-heading h2 {
+  .partner-carousel-heading h1,
+.partner-carousel-heading h2 {
     font-size: 1.45rem;
   }
 
