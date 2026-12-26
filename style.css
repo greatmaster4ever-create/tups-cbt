@@ -7113,6 +7113,33 @@ linear-gradient(
 
 }
 
+.footer-links {
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.footer-links a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.footer-links a:hover,
+.footer-links a:focus-visible {
+  color: var(--tups-blue);
+  text-decoration: underline;
+}
+
+.product-portal-link {
+  margin: 0 0 14px;
+  font-weight: 700;
+}
+
+.product-portal-link a {
+  color: var(--tups-blue);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* =========================================================
    MOBILE SIDEBAR HANDLE - VERTICAL OPEN INSTRUCTION
 ========================================================= */
