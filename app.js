@@ -5012,3 +5012,94 @@ document.addEventListener("click", function (event) {
 
 window.addEventListener("popstate",function(){loadPage(getPageFromLocation(),{updateHistory:false,scroll:false});});
 loadPage(getPageFromLocation(),{updateHistory:false,scroll:false});
+
+/* =========================================================
+   TUPS GA4 ENGAGEMENT EVENTS
+   Tracks five non-sensitive visitor interactions.
+   No form values or visitor personal data are sent to GA4.
+========================================================= */
+
+(function initializeTupsGa4EngagementEvents() {
+  function sendTupsGa4Event(eventName, parameters) {
+    if (typeof window.gtag !== "function") {
+      return;
+    }
+
+    window.gtag("event", eventName, {
+      ...parameters,
+      transport_type: "beacon"
+    });
+  }
+
+  document.addEventListener("click", function (event) {
+    const clickedElement =
+      event.target instanceof Element
+        ? event.target.closest("a, button")
+        : null;
+
+    if (!clickedElement) {
+      return;
+    }
+
+    // 1. Contact enquiry modal opened from the Send an Enquiry action.
+    if (
+      clickedElement.matches(".application-trigger") &&
+      (clickedElement.dataset.app || "").trim().toLowerCase() === "general enquiry"
+    ) {
+      sendTupsGa4Event("contact_enquiry_open", {
+        link_text: (clickedElement.textContent || "").trim().slice(0, 100)
+      });
+    }
+
+    // 2. Telephone link clicked.
+    if (
+      clickedElement.matches('a[href^="tel:"]')
+    ) {
+      sendTupsGa4Event("phone_click", {
+        link_url: clickedElement.href,
+        link_text: (clickedElement.textContent || "").trim().slice(0, 100)
+      });
+    }
+
+    // 3. TUPS email link clicked.
+    if (
+      clickedElement.matches('a[href^="mailto:"]')
+    ) {
+      sendTupsGa4Event("email_click", {
+        link_url: clickedElement.href,
+        link_text: (clickedElement.textContent || "").trim().slice(0, 100)
+      });
+    }
+
+    // 4 and 5. Product portal links clicked.
+    const rawHref =
+      clickedElement.getAttribute("href") || "";
+
+    let destinationHost = "";
+    if (rawHref) {
+      try {
+        destinationHost = new URL(rawHref, window.location.href).hostname.toLowerCase();
+      } catch (_) {
+        destinationHost = "";
+      }
+    }
+
+    if (
+      destinationHost === "cbt.tupstechnologies.com" ||
+      clickedElement.matches(".cbt-button")
+    ) {
+      sendTupsGa4Event("cbt_portal_click", {
+        link_url: rawHref || "https://cbt.tupstechnologies.com/",
+        link_text: (clickedElement.textContent || "").trim().slice(0, 100)
+      });
+    } else if (
+      destinationHost === "www.tupstechnologies.com" ||
+      destinationHost === "tupstechnologies.com"
+    ) {
+      sendTupsGa4Event("school_portal_click", {
+        link_url: rawHref,
+        link_text: (clickedElement.textContent || "").trim().slice(0, 100)
+      });
+    }
+  });
+})();
