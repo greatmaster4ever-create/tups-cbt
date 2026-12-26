@@ -5020,7 +5020,7 @@ loadPage(getPageFromLocation(),{updateHistory:false,scroll:false});
 ========================================================= */
 
 (function initializeTupsGa4EngagementEvents() {
-  function sendTupsGa4Event(eventName, parameters) {
+  function sendTupsGa4Event(eventName, parameters = {}) {
     if (typeof window.gtag !== "function") {
       return;
     }
@@ -5055,20 +5055,16 @@ loadPage(getPageFromLocation(),{updateHistory:false,scroll:false});
     if (
       clickedElement.matches('a[href^="tel:"]')
     ) {
-      sendTupsGa4Event("phone_click", {
-        link_url: clickedElement.href,
-        link_text: (clickedElement.textContent || "").trim().slice(0, 100)
-      });
+      // Do not send the telephone number or visible link text to GA4.
+      sendTupsGa4Event("phone_click");
     }
 
     // 3. TUPS email link clicked.
     if (
       clickedElement.matches('a[href^="mailto:"]')
     ) {
-      sendTupsGa4Event("email_click", {
-        link_url: clickedElement.href,
-        link_text: (clickedElement.textContent || "").trim().slice(0, 100)
-      });
+      // Do not send the email address or visible link text to GA4.
+      sendTupsGa4Event("email_click");
     }
 
     // 4 and 5. Product portal links clicked.
