@@ -3684,86 +3684,119 @@ applicationModal.addEventListener(
 
 if (applicationForm) {
 
+  applicationForm.addEventListener("submit", async function (event) {
+    event.preventDefault();
 
-  applicationForm.addEventListener(
-    "submit",
-    function (event) {
+    const app = selectedApp.value || "General Enquiry";
+    const name = document.getElementById("visitor-name").value.trim();
+    const phone = document.getElementById("visitor-phone").value.trim();
+    const email = document.getElementById("visitor-email").value.trim();
+    const message = document.getElementById("visitor-message").value.trim();
 
+    if (!name || !phone || !email || !message) {
+      alert("Please complete all required fields.");
+      return;
+    }
 
-      event.preventDefault();
+    const submitButton = applicationForm.querySelector('button[type="submit"]');
+    const originalButtonHTML = submitButton ? submitButton.innerHTML : "";
+    let statusMessage = applicationForm.querySelector("#application-submit-status");
 
+    if (!statusMessage) {
+      statusMessage = document.createElement("p");
+      statusMessage.id = "application-submit-status";
+      statusMessage.setAttribute("role", "status");
+      statusMessage.setAttribute("aria-live", "polite");
+      statusMessage.style.cssText =
+        "display:none;margin:0 0 16px;padding:12px 14px;border-radius:8px;font-size:14px;line-height:1.5;";
+      const formActions = applicationForm.querySelector(".form-actions");
+      if (formActions) applicationForm.insertBefore(statusMessage, formActions);
+      else applicationForm.appendChild(statusMessage);
+    }
 
-      const app =
-        selectedApp.value;
+    function showSubmissionStatus(text) {
+      statusMessage.textContent = text;
+      statusMessage.style.display = "block";
+      statusMessage.style.background = "#fff1f0";
+      statusMessage.style.color = "#a12622";
+      statusMessage.style.border = "1px solid #f3b8b5";
+    }
 
+    if (submitButton) {
+      submitButton.disabled = true;
+      submitButton.setAttribute("aria-busy", "true");
+      submitButton.textContent = "Submitting...";
+    }
+    statusMessage.style.display = "none";
+    statusMessage.textContent = "";
 
-      const name =
-        document.getElementById(
-          "visitor-name"
-        ).value.trim();
-
-
-      const phone =
-        document.getElementById(
-          "visitor-phone"
-        ).value.trim();
-
-
-      const email =
-        document.getElementById(
-          "visitor-email"
-        ).value.trim();
-
-
-      const message =
-        document.getElementById(
-          "visitor-message"
-        ).value.trim();
-
-
-      if (
-        !name ||
-        !phone ||
-        !email ||
-        !message
-      ) {
-
-        alert(
-          "Please complete all required fields."
-        );
-
-        return;
-
-      }
-
-
-      /*
-        EMAIL SUBMISSION WILL BE CONNECTED
-        SECURELY IN THE NEXT DEVELOPMENT STEP.
-
-        We intentionally do NOT put email
-        credentials inside this public file.
-      */
-
-
-      alert(
-        "Thank you, " +
-        name +
-        ". Your interest in " +
-        app +
-        " has been recorded. " +
-        "The secure email submission service will be connected shortly."
+    try {
+      const response = await fetch(
+        "https://lbeogliqawtqigipwjuh.supabase.co/functions/v1/submit-website-application",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "apikey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxiZW9nbGlxYXd0cWlnaXB3anVoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODcyNzM1NDYsImV4cCI6MjEwMjg0OTU0Nn0.oBIV9Pzi4ajRgwdUt3tWEN1bl1O21TztLd_3hJmsy9M",
+            "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxiZW9nbGlxYXd0cWlnaXB3anVoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODcyNzM1NDYsImV4cCI6MjEwMjg0OTU0Nn0.oBIV9Pzi4ajRgwdUt3tWEN1bl1O21TztLd_3hJmsy9M"
+          },
+          body: JSON.stringify({
+            application_type: app,
+            full_name: name,
+            phone: phone,
+            email: email,
+            message: message
+          })
+        }
       );
 
+      let result = {};
+      try {
+        result = await response.json();
+      } catch (_) {
+        result = {};
+      }
+
+      if (!response.ok || result.success !== true) {
+        showSubmissionStatus(
+          result && result.message
+            ? result.message
+            : "We could not submit your enquiry. Please try again. Your form details have been kept."
+        );
+        return;
+      }
+
+      if (result.email_sent === false) {
+        alert(
+          "Thank you, " + name +
+          ". Your enquiry has been received and saved successfully. " +
+          "Our email notification is temporarily delayed, but your enquiry is safely recorded."
+        );
+      } else {
+        alert(
+          "Thank you, " + name +
+          ". Your enquiry has been submitted successfully. Our team will get back to you shortly."
+        );
+      }
 
       applicationForm.reset();
-
-
       closeApplicationModal();
 
-
+    } catch (error) {
+      console.error("Website enquiry submission failed:", error);
+      showSubmissionStatus(
+        "We could not connect to the submission service. Please check your internet connection and try again. Your form details have been kept."
+      );
+    } finally {
+      if (submitButton) {
+        submitButton.disabled = false;
+        submitButton.removeAttribute("aria-busy");
+        submitButton.innerHTML = originalButtonHTML;
+      }
     }
-  );
+  });
+
+
 
 
 }
