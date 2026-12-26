@@ -3766,6 +3766,14 @@ if (applicationForm) {
         return;
       }
 
+      // Record only a successful server-confirmed enquiry submission.
+      // Do not send form values or other personal data to Google Analytics.
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "contact_enquiry_submit", {
+          transport_type: "beacon"
+        });
+      }
+
       if (result.email_sent === false) {
         alert(
           "Thank you, " + name +
