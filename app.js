@@ -2444,6 +2444,23 @@ function initializeCBTImageLightbox() {
   const galleryImages = document.querySelectorAll(".tups-app-gallery .tups-app-image img");
   if (!galleryImages.length) return;
 
+  if (!document.getElementById("tups-cbt-gallery-lightbox-styles")) {
+    const galleryStyles = document.createElement("style");
+    galleryStyles.id = "tups-cbt-gallery-lightbox-styles";
+    galleryStyles.textContent = `
+      .cta-section h2, .cta-section h3 { color: #ffffff; }
+      .tups-app-image img[role="button"] { cursor: zoom-in; }
+      .tups-app-image img[role="button"]:focus-visible { outline: 3px solid var(--tups-blue); outline-offset: -3px; }
+      .tups-image-lightbox { position: fixed; inset: 0; z-index: 5000; display: none; align-items: center; justify-content: center; padding: 30px; background: rgba(0,0,0,.94); }
+      .tups-image-lightbox.show { display: flex; }
+      .tups-image-lightbox-preview { display: block; max-width: 96vw; max-height: 92vh; width: auto; height: auto; object-fit: contain; box-shadow: 0 12px 50px rgba(0,0,0,.55); }
+      .tups-image-lightbox-close { position: absolute; top: 18px; right: 22px; width: 46px; height: 46px; border: 0; border-radius: 50%; background: #fff; color: #111; font-size: 32px; line-height: 1; cursor: pointer; }
+      body.tups-image-lightbox-open { overflow: hidden; }
+      @media (max-width: 600px) { .tups-image-lightbox { padding: 12px; } .tups-image-lightbox-close { top: 10px; right: 10px; } }
+    `;
+    document.head.appendChild(galleryStyles);
+  }
+
   let lightbox = document.getElementById("tups-image-lightbox");
   if (!lightbox) {
     lightbox = document.createElement("div");
