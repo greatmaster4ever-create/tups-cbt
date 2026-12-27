@@ -1856,6 +1856,7 @@ const pages = {
 <section class="content-page">
   <h1>Frequently Asked Questions About TUPS Technologies</h1>
   <p>Find answers to common questions about TUPS School Management, TUPS CBT, school advertising and the digital services offered by TUPS Technologies. If your question is not covered here, use the <a href="/contact/">Contact page</a> to send an enquiry.</p>
+  <h2 class="faq-section-heading">General TUPS Questions</h2>
   <div class="faq-list">
     <div class="faq-item"><button class="faq-question" type="button">What is TUPS School Management Software?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">TUPS School Management is a digital school administration platform designed to help schools organise student records, attendance, school fees, financial information, result computation, digital results, announcements and parent–teacher communication.</div></div></div>
     <div class="faq-item"><button class="faq-question" type="button">Who can use TUPS School Management?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">The platform is designed for schools and their authorised users, including administrators, teachers, students and parents. Access is organised around the information and activities relevant to each user.</div></div></div>
