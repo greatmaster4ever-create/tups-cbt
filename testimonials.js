@@ -14,5 +14,7 @@ status.className="testimonial-submit-status";status.textContent="";button.disabl
 try{const res=await fetch(endpoint,{method:"POST",headers,body:JSON.stringify(payload)});const out=await res.json();if(!res.ok||!out.success)throw Error(out.message||"Submission failed. Please try again.");status.textContent=out.message||"Thank you. Your testimonial has been submitted for review.";status.classList.add("is-success");form.reset();}
 catch(err){status.textContent=err.message||"We could not submit your testimonial. Please try again.";status.classList.add("is-error");}
 finally{button.disabled=false;button.textContent="Submit Testimonial";}}
-document.addEventListener("DOMContentLoaded",()=>{load();const form=document.getElementById("testimonial-submit-form");if(form)form.addEventListener("submit",submit);});
+function initialise(){const target=document.getElementById("testimonial-list");if(target&&!target.dataset.loaded){target.dataset.loaded="true";load();}}
+document.addEventListener("submit",event=>{if(event.target&&event.target.id==="testimonial-submit-form")submit(event);});
+document.addEventListener("DOMContentLoaded",()=>{initialise();const observer=new MutationObserver(initialise);observer.observe(document.getElementById("content-area")||document.body,{childList:true,subtree:true});});
 })();
