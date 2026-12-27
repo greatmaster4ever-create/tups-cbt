@@ -2444,11 +2444,28 @@ function initializeCBTImageLightbox() {
   const galleryImages = document.querySelectorAll(".tups-app-gallery .tups-app-image img");
   if (!galleryImages.length) return;
 
+  // Mark only the CBT landing page so its post-gallery cards can be styled
+  // without changing cards on the School Management page or elsewhere.
+  const cbtGalleryHeading = document.getElementById("cbt-gallery-heading");
+  const cbtLandingPage = cbtGalleryHeading
+    ? cbtGalleryHeading.closest(".content-page")
+    : null;
+
+  if (cbtLandingPage) {
+    cbtLandingPage.classList.add("cbt-landing-page");
+  }
+
   if (!document.getElementById("tups-cbt-gallery-lightbox-styles")) {
     const galleryStyles = document.createElement("style");
     galleryStyles.id = "tups-cbt-gallery-lightbox-styles";
     galleryStyles.textContent = `
       .cta-section h2, .cta-section h3 { color: #ffffff; }
+      .cbt-landing-page > .content-grid .content-card {
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+      }
+      .cbt-landing-page > .content-grid .content-card:hover {
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
+      }
       .tups-app-image img[role="button"] { cursor: zoom-in; }
       .tups-app-image img[role="button"]:focus-visible { outline: 3px solid var(--tups-blue); outline-offset: -3px; }
       .tups-image-lightbox { position: fixed; inset: 0; z-index: 5000; display: none; align-items: center; justify-content: center; padding: 30px; background: rgba(0,0,0,.94); }
