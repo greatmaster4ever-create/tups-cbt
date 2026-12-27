@@ -150,8 +150,8 @@ const pages = {
   <div class="home-promo-app">
 
     <img
-      src="images/tups-school-result-checker-mobile.jpg"
-      alt="TUPS online student result checker displayed on a mobile phone"
+      src="images/tups-school-management-mobile-login.jpg"
+      alt="TUPS school management portal login displayed on a mobile phone"
       loading="lazy"
       decoding="async"
     >
@@ -2059,7 +2059,7 @@ const SEO_ROUTE_CONFIG = {
     "path": "/services/school-management/",
     "title": "School Management Software in Nigeria | TUPS Technologies",
     "description": "TUPS School Management is a school management system for Nigerian schools, with tools for student records, attendance, school fees, results and parent–teacher communication.",
-    "image": "/images/tups-school-result-checker-mobile.jpg"
+    "image": "/images/tups-school-management-mobile-login.jpg"
   },
   "web-design": {
     "path": "/services/web-design/",
