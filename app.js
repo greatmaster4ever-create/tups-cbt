@@ -779,7 +779,7 @@ const pages = {
       <div class="tups-module-image">
         <img
           src="images/tups-programmed-results.jpg"
-          alt="TUPS school announcements dashboard showing school events and notices"
+          alt="TUPS Programmed Results Grading System"
           loading="lazy"
           decoding="async"
         >
@@ -2075,7 +2075,7 @@ const SEO_ROUTE_CONFIG = {
     "path": "/services/content-creation/",
     "title": "Digital Content Creation | TUPS Technologies",
     "description": "TUPS Technologies creates visual, written and social media content to help organisations communicate their message effectively.",
-    "image": "/images/tups-school-announcements-dashboard.jpg"
+    "image": "/images/tups-logo-transparent.png"
   }
 };
 function getPageFromLocation(){
