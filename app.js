@@ -863,61 +863,53 @@ const pages = {
 </div>
 
 
-<!-- TESTIMONIAL -->
-	  
+<!-- CLIENT TESTIMONIALS -->
+<section class="testimonials-section" id="client-testimonials">
+  <div class="section-heading">
+    <h3>What Our Clients Say</h3>
+    <p>Hear from schools and organisations using TUPS Technologies.</p>
+  </div>
 
-      <!-- TESTIMONIAL -->
+  <div class="testimonial-list" id="testimonial-list" aria-live="polite">
+    <p class="testimonial-loading">Loading approved testimonials...</p>
+  </div>
 
-      <section class="testimonials-section">
+  <div class="testimonial-submit-panel">
+    <div class="testimonial-submit-heading">
+      <h4>Share Your Experience with TUPS</h4>
+      <p>Have you worked with us or used one of our solutions? We would love to hear from you.</p>
+    </div>
+    <form id="testimonial-submit-form" class="testimonial-submit-form">
+      <div class="testimonial-form-grid">
+        <label>Full name <span aria-hidden="true">*</span>
+          <input name="full_name" type="text" maxlength="120" autocomplete="name" required>
+        </label>
+        <label>School / Organisation <span aria-hidden="true">*</span>
+          <input name="organisation" type="text" maxlength="160" autocomplete="organization" required>
+        </label>
+        <label>Position / Designation
+          <input name="designation" type="text" maxlength="120" placeholder="e.g. School Administrator">
+        </label>
+        <label>Email address (optional)
+          <input name="email" type="email" maxlength="254" autocomplete="email">
+        </label>
+      </div>
+      <label class="testimonial-comment-label">Your testimonial <span aria-hidden="true">*</span>
+        <textarea name="testimonial" rows="5" minlength="20" maxlength="2000" required placeholder="Tell us about your experience with TUPS..."></textarea>
+      </label>
+      <div class="testimonial-honeypot" aria-hidden="true">
+        <label>Leave this field empty<input name="website" type="text" tabindex="-1" autocomplete="off"></label>
+      </div>
+      <div class="testimonial-form-actions">
+        <button type="submit" class="testimonial-submit-button">Submit Testimonial</button>
+        <p class="testimonial-privacy-note">Submissions are reviewed by TUPS before they appear publicly.</p>
+      </div>
+      <p id="testimonial-submit-status" class="testimonial-submit-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
 
-        <div class="section-heading">
-
-          <h3>
-            What Our Clients Say
-          </h3>
-
-          <p>
-            A dedicated space for testimonials
-            from TUPS partner schools.
-          </p>
-
-        </div>
-
-
-        <div class="testimonial-card">
-
-          <div class="quote-icon">
-
-            <i class="fa-solid fa-quote-left"></i>
-
-          </div>
-
-
-          <blockquote>
-
-            "TUPS has helped
-	  us embrace
-            technology and improve the way
-            we manage and communicate our
-            school activities."
-
-          </blockquote>
-
-
-          <div class="testimonial-author">
-
-            — TUPS Partner School
-
-          </div>
-
-        </div>
-
-      </section>
-
-
-
-
-      <!-- CTA -->
+<!-- CTA -->
 
       <section class="cta-section">
 
