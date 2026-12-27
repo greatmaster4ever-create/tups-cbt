@@ -150,9 +150,9 @@ const pages = {
   <div class="home-promo-app">
 
     <img
-      src="images/mobile.jpg"
-      alt="TUPS School Management App"
-      loading="lazy"
+      src="images/tups-school-management-mobile-login.jpg"
+      alt="TUPS school management portal login displayed on a mobile phone"
+      loading="eager" fetchpriority="high"
       decoding="async"
     >
 
@@ -573,8 +573,8 @@ const pages = {
 
       <div class="tups-module-image">
         <img
-          src="images/attendance.jpg"
-          alt="TUPS Attendance Module"
+          src="images/tups-school-attendance-management.jpg"
+          alt="TUPS school attendance management dashboard showing daily attendance records"
           loading="lazy"
           decoding="async"
         >
@@ -603,8 +603,8 @@ const pages = {
 
       <div class="tups-module-image">
         <img
-          src="images/calendar.jpg"
-          alt="TUPS School Calendar"
+          src="images/tups-school-calendar-dashboard.jpg"
+          alt="TUPS school calendar dashboard showing scheduled school events"
           loading="lazy"
           decoding="async"
         >
@@ -632,8 +632,8 @@ const pages = {
 
       <div class="tups-module-image">
         <img
-          src="images/communication book.jpg"
-          alt="TUPS Communication Book"
+          src="images/tups-school-communication-book-dashboard.jpg"
+          alt="TUPS digital school communication book dashboard for teachers and parents"
           loading="lazy"
           decoding="async"
         >
@@ -662,8 +662,8 @@ const pages = {
 
       <div class="tups-module-image">
         <img
-          src="images/result checker.jpg"
-          alt="TUPS Online Result Checker"
+          src="images/tups-school-online-result-checker.jpg"
+          alt="TUPS online student result checker form"
           loading="lazy"
           decoding="async"
         >
@@ -806,8 +806,8 @@ const pages = {
 
       <div class="tups-module-image">
         <img
-          src="images/announcement.jpg"
-          alt="TUPS Programmed Results Grading System"
+          src="images/tups-school-announcements-dashboard.jpg"
+          alt="TUPS school announcements dashboard showing school events and notices"
           loading="lazy"
           decoding="async"
         >
@@ -1046,8 +1046,8 @@ const pages = {
             <div class="tups-app-image">
 
               <img
-                src="images/Login.jpg"
-                alt="TUPS School Login Dashboard"
+                src="images/tups-school-login-dashboard.jpg"
+                alt="TUPS school login screen for accessing the school management system"
                 loading="lazy"
                 decoding="async"
               >
@@ -1076,8 +1076,8 @@ const pages = {
             <div class="tups-app-image">
 
               <img
-                src="images/Dashboard.jpg"
-                alt="TUPS School Management Dashboard"
+                src="images/tups-school-management-dashboard.jpg"
+                alt="TUPS school management dashboard for school administration"
                 loading="lazy"
                 decoding="async"
               >
@@ -1140,8 +1140,8 @@ const pages = {
             <div class="tups-app-image">
 
               <img
-                src="images/attendance.jpg"
-                alt="TUPS Student Attendance"
+                src="images/tups-school-attendance-management.jpg"
+                alt="TUPS school attendance management dashboard showing daily attendance records"
                 loading="lazy"
                 decoding="async"
               >
@@ -1397,8 +1397,8 @@ const pages = {
             <div class="tups-app-image">
 
               <img
-                src="images/announcement.jpg"
-                alt="TUPS School Announcements and Advertising"
+                src="images/tups-school-announcements-dashboard.jpg"
+                alt="TUPS school announcements dashboard showing school events and notices"
                 loading="lazy"
                 decoding="async"
               >
@@ -1538,10 +1538,10 @@ const pages = {
     <div class="tups-app-gallery">
       <article class="tups-app-card"><div class="tups-app-image"><img src="images/home-real-exam.webp" alt="Student using the TUPS CBT computer-based examination room" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>Student Examination Room</h3><p>Students access examinations assigned by their school through the TUPS CBT examination room.</p></div></article>
       <article class="tups-app-card"><div class="tups-app-image"><img src="images/home-cbt.webp" alt="TUPS CBT online examination platform for Nigerian schools" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>CBT Platform Access</h3><p>Authorised school users access the platform through a web browser on supported devices.</p></div></article>
-      <article class="tups-app-card"><div class="tups-app-image"><img src="images/cbt%20sch%20admin%20dash.PNG" alt="TUPS CBT school administrator dashboard for managing examination workspaces" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>School Administrator Dashboard</h3><p>A school-level workspace for administrators to oversee examination activity and student records.</p></div></article>
-      <article class="tups-app-card"><div class="tups-app-image"><img src="images/cbt%20sch%20admin%20result%20panel.PNG" alt="TUPS CBT school administrator examination results panel" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>School Results Panel</h3><p>Review examination results and access assessment information from the school administration workspace.</p></div></article>
-      <article class="tups-app-card"><div class="tups-app-image"><img src="images/cbt%20teacher%20dash%20Result%20view.PNG" alt="TUPS CBT teacher dashboard displaying examination results" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>Teacher Results View</h3><p>Teachers can review examination performance and result information for their assigned classes.</p></div></article>
-      <article class="tups-app-card"><div class="tups-app-image"><img src="images/cbt%20teacher%20question%20extraction.PNG" alt="TUPS CBT teacher question preparation and extraction interface" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>Teacher Question Preparation</h3><p>Question extraction tools support teachers as they prepare examination content.</p></div></article>
+      <article class="tups-app-card"><div class="tups-app-image"><img src="images/tups-cbt-school-admin-dashboard.png" alt="TUPS CBT school administrator dashboard for managing examination workspaces" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>School Administrator Dashboard</h3><p>A school-level workspace for administrators to oversee examination activity and student records.</p></div></article>
+      <article class="tups-app-card"><div class="tups-app-image"><img src="images/tups-cbt-school-admin-results-panel.png" alt="TUPS CBT school administrator examination results panel" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>School Results Panel</h3><p>Review examination results and access assessment information from the school administration workspace.</p></div></article>
+      <article class="tups-app-card"><div class="tups-app-image"><img src="images/tups-cbt-teacher-results-dashboard.png" alt="TUPS CBT teacher dashboard displaying examination results" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>Teacher Results View</h3><p>Teachers can review examination performance and result information for their assigned classes.</p></div></article>
+      <article class="tups-app-card"><div class="tups-app-image"><img src="images/tups-cbt-teacher-question-extraction.png" alt="TUPS CBT teacher question preparation and extraction interface" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>Teacher Question Preparation</h3><p>Question extraction tools support teachers as they prepare examination content.</p></div></article>
     </div>
   </section>
 
@@ -2059,7 +2059,7 @@ const SEO_ROUTE_CONFIG = {
     "path": "/services/school-management/",
     "title": "School Management Software in Nigeria | TUPS Technologies",
     "description": "TUPS School Management is a school management system for Nigerian schools, with tools for student records, attendance, school fees, results and parent–teacher communication.",
-    "image": "/images/mobile.jpg"
+    "image": "/images/tups-school-management-mobile-login.jpg"
   },
   "web-design": {
     "path": "/services/web-design/",
@@ -2075,7 +2075,7 @@ const SEO_ROUTE_CONFIG = {
     "path": "/services/content-creation/",
     "title": "Digital Content Creation | TUPS Technologies",
     "description": "TUPS Technologies creates visual, written and social media content to help organisations communicate their message effectively.",
-    "image": "/images/announcement.jpg"
+    "image": "/images/tups-logo-transparent.png"
   }
 };
 function getPageFromLocation(){
