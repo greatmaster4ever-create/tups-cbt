@@ -152,7 +152,7 @@ const pages = {
     <img
       src="images/tups-school-management-mobile-login.jpg"
       alt="TUPS school management portal login displayed on a mobile phone"
-      loading="lazy"
+      loading="eager" fetchpriority="high"
       decoding="async"
     >
 
