@@ -955,133 +955,46 @@ const pages = {
 
   services: `
 <section class="content-page">
-  <h1>Our Services</h1>
-  <p>TUPS Technologies provides practical school technology and digital services that help educational institutions, organisations and businesses manage operations, communicate effectively and build their online presence.</p>
+  <h1>Technology and Digital Services for Schools and Organisations</h1>
+  <p>TUPS Technologies brings together school software and practical digital services for educational institutions, businesses and organisations. The aim is to help schools organise important information, support day-to-day administration, communicate with their communities and present their work clearly online.</p>
+  <h2>School Technology Solutions</h2>
   <div class="content-grid">
-    <article class="content-card"><div class="card-icon"><i class="fa-solid fa-school"></i></div><h3>School Management Software</h3><p>A digital school management platform designed to support administration, academic records, results, communication and day-to-day school operations.</p><p><a href="https://www.tupstechnologies.com" target="_blank" rel="noopener">Visit the School Management platform</a></p></article>
-    <article class="content-card"><div class="card-icon"><i class="fa-solid fa-laptop-code"></i></div><h3>Computer-Based Testing</h3><p>TUPS CBT provides schools with a dedicated environment for creating and conducting computer-based examinations.</p><button class="cta-button" data-page-action="cbt" type="button">Explore TUPS CBT</button></article>
-    <article class="content-card"><div class="card-icon"><i class="fa-solid fa-bullhorn"></i></div><h3>School Advertising</h3><p>Promote school activities, announcements, events and achievements through TUPS school publicity and advertising opportunities.</p><button class="cta-button" data-page-action="advertisements" type="button">Explore Advertising</button></article>
-    <article class="content-card"><div class="card-icon"><i class="fa-solid fa-globe"></i></div><h3>Website Design and Development</h3><p>Website design and development services for schools, businesses and organisations that need a professional online presence.</p><button class="cta-button" data-page-action="contact" type="button">Discuss a Website</button></article>
-    <article class="content-card"><div class="card-icon"><i class="fa-solid fa-pen-nib"></i></div><h3>Graphics Design</h3><p>Creative graphics and visual communication for school publicity, announcements, campaigns and business communication.</p><button class="cta-button" data-page-action="contact" type="button">Request Graphics Design</button></article>
-    <article class="content-card"><div class="card-icon"><i class="fa-solid fa-photo-film"></i></div><h3>Digital Content Creation</h3><p>Digital content and promotional materials to help schools and organisations communicate their activities and services.</p><button class="cta-button" data-page-action="contact" type="button">Discuss Content Creation</button></article>
+    <article class="content-card"><div class="card-icon"><i class="fa-solid fa-school"></i></div><h3>School Management Software</h3><p>TUPS School Management supports school administration, student information, attendance, fees, financial monitoring, result computation, digital results and parent–teacher communication.</p><p><a href="/services/school-management/">Explore TUPS School Management</a></p><p><a href="https://www.tupstechnologies.com/" target="_blank" rel="noopener">Open the School Management portal</a></p></article>
+    <article class="content-card"><div class="card-icon"><i class="fa-solid fa-laptop-code"></i></div><h3>Computer-Based Testing</h3><p>TUPS CBT gives schools a dedicated browser-based environment for preparing examinations, organising candidate activity and reviewing examination information and results.</p><p><a href="/cbt/">Explore TUPS CBT for Schools</a></p></article>
   </div>
-</section>`,
+  <h2>Digital Communication and Creative Services</h2>
+  <div class="content-grid">
+    <article class="content-card"><div class="card-icon"><i class="fa-solid fa-bullhorn"></i></div><h3>School Advertising and Publicity</h3><p>Give school activities, admissions notices, events, announcements and achievements a digital showcase through TUPS partner-school publicity.</p><p><a href="/advertisements/">Explore School Advertising</a></p></article>
+    <article class="content-card"><div class="card-icon"><i class="fa-solid fa-globe"></i></div><h3>Website Design and Development</h3><p>Build a clear online presence for a school, business or organisation with a website that presents its identity, services, information and contact channels.</p><p><a href="/services/web-design/">Explore Website Design</a></p></article>
+    <article class="content-card"><div class="card-icon"><i class="fa-solid fa-pen-nib"></i></div><h3>Graphics Design</h3><p>Communicate information visually through branding materials, flyers, posters, announcements and campaign graphics for schools and organisations.</p><p><a href="/services/graphics-design/">Explore Graphics Design</a></p></article>
+    <article class="content-card"><div class="card-icon"><i class="fa-solid fa-photo-film"></i></div><h3>Digital Content Creation</h3><p>Prepare visual, written and social content that helps organisations explain their activities, share updates and communicate with their audiences.</p><p><a href="/services/content-creation/">Explore Content Creation</a></p></article>
+  </div>
+  <section class="cta-section"><h2>Discuss a TUPS Service</h2><p>Tell us about your school, organisation or project and the service you are interested in. Our enquiry form provides a direct way to share the details with TUPS Technologies.</p><button class="cta-button application-trigger" data-app="General Enquiry" type="button">Make an Enquiry</button></section>
+</section>
+  `,
 
   about: `
-
-    <section class="content-page">
-
-      <h1>
-        About Us
-      </h1>
-
-      <p>
-        TUPS Technologies is a technology and
-        digital services brand focused on building
-        practical solutions for schools,
-        organisations and businesses.
-      </p>
-
-
-      <div class="developer-profile">
-
-
-        <div class="developer-photo">
-
-          <img
-            src="images/Obaino.webp"
-            alt="Kelvin Obi"
-            loading="lazy"
-            decoding="async"
-          >
-
-        </div>
-
-
-        <div class="developer-text">
-
-          <h3>
-            Kelvin Obi
-          </h3>
-
-          <div class="developer-role">
-            Lead Software Developer
-          </div>
-
-
-          <p>
-            Kelvin Obi is the lead software developer
-            behind TUPS Technologies and the developer
-            of the TUPS School Management ecosystem.
-          </p>
-
-
-          <p>
-            His work focuses on creating practical
-            digital systems that help schools move
-            important administrative and academic
-            processes from traditional methods into
-            efficient digital workflows.
-          </p>
-
-
-          <p>
-            TUPS Technologies combines software
-            development with web design, graphics,
-            content creation and digital advertising
-            to provide a broader technology service
-            for schools and organisations.
-          </p>
-
-
-          <div class="profile-links">
-
-            <a
-              href="#"
-              title="LinkedIn"
-              aria-label="LinkedIn"
-            >
-
-              <i class="fa-brands fa-linkedin-in"></i>
-
-            </a>
-
-
-            <a
-              href="#"
-              title="Facebook"
-              aria-label="Facebook"
-            >
-
-              <i class="fa-brands fa-facebook-f"></i>
-
-            </a>
-
-          </div>
-
-
-        </div>
-
-      </div>
-
-
-
-      <section class="cta-section">
-
-        <h3>
-          Building Technology for Better Schools
-        </h3>
-
-        <p>
-          Our goal is simple: create technology
-          that is useful, accessible and relevant
-          to the people who use it.
-        </p>
-
-      </section>
-
-    </section>
-
+<section class="content-page">
+  <h1>About TUPS Technologies</h1>
+  <p>TUPS Technologies is a technology and digital services brand focused on building practical solutions for schools, organisations and businesses. Its work brings together school software, computer-based testing, website development, graphics design, digital content creation and school publicity.</p>
+  <div class="developer-profile">
+    <div class="developer-photo"><img src="images/Obaino.webp" alt="Kelvin Obi, Lead Software Developer at TUPS Technologies" loading="lazy" decoding="async"></div>
+    <div class="developer-text">
+      <h2>Kelvin Obi</h2><div class="developer-role">Lead Software Developer</div>
+      <p>Kelvin Obi is the lead software developer behind TUPS Technologies and the developer of the TUPS School Management ecosystem. His work focuses on creating practical digital systems that help schools organise administrative and academic processes through structured digital workflows.</p>
+      <p>The TUPS School Management platform brings together areas such as student records, attendance, school fees, financial monitoring, result computation, digital results, announcements and parent–teacher communication. TUPS CBT extends the company's school technology work into browser-based computer examinations, with tools for school administrators, teachers and students.</p>
+      <p>Alongside software development, TUPS Technologies provides website design, graphics design, content creation and digital advertising services. These services support schools and organisations that need both practical technology tools and clear ways to communicate their work.</p>
+    </div>
+  </div>
+  <h2>Building Technology for Better Schools</h2>
+  <p>The focus is on useful technology: tools that address real school and organisational workflows, present information clearly and make important activities easier to organise. Product pages on this website explain the available school platforms, show interface images and link to the relevant portals.</p>
+  <div class="content-grid">
+    <article class="content-card"><h3>School-focused software</h3><p>Digital systems for school administration, academic records, attendance, results and communication.</p></article>
+    <article class="content-card"><h3>Examination technology</h3><p>A dedicated computer-based testing platform for schools that want to organise examinations through a browser-based system.</p></article>
+    <article class="content-card"><h3>Digital services</h3><p>Websites, visual design, content and publicity support for schools, businesses and organisations.</p></article>
+  </div>
+  <section class="cta-section"><h2>Connect with TUPS Technologies</h2><p>Explore our <a href="/services/">services</a> or <a href="/contact/">contact the team</a> about a school technology or digital service enquiry.</p></section>
+</section>
   `,
 
 
@@ -1572,121 +1485,48 @@ const pages = {
   ======================================================== */
 
   cbt: `
-
-    <section class="content-page">
-
-      <h1>
-        TUPS CBT
-      </h1>
-
-      <p>
-        TUP CBT is our dedicated Computer Based
-        Testing platform for schools.
-      </p>
-
-
-      <div class="content-grid">
-
-
-        <article class="content-card">
-
-          <div class="card-icon">
-            <i class="fa-solid fa-file-circle-plus"></i>
-          </div>
-
-          <h3>
-            Examination Management
-          </h3>
-
-          <p>
-            Schools can prepare and manage
-            computer-based examinations digitally.
-          </p>
-
-        </article>
-
-
-        <article class="content-card">
-
-          <div class="card-icon">
-            <i class="fa-solid fa-clock"></i>
-          </div>
-
-          <h3>
-            Exam Scheduling
-          </h3>
-
-          <p>
-            Organise examination sessions
-            according to school schedules.
-          </p>
-
-        </article>
-
-
-        <article class="content-card">
-
-          <div class="card-icon">
-            <i class="fa-solid fa-laptop"></i>
-          </div>
-
-          <h3>
-            Student Testing
-          </h3>
-
-          <p>
-            Students can access assigned
-            examinations through the CBT system.
-          </p>
-
-        </article>
-
-
-        <article class="content-card">
-
-          <div class="card-icon">
-            <i class="fa-solid fa-chart-column"></i>
-          </div>
-
-          <h3>
-            Digital Assessment
-          </h3>
-
-          <p>
-            Support modern computer-based
-            assessment workflows.
-          </p>
-
-        </article>
-
-
-      </div>
-
-
-      <section class="cta-section">
-
-        <h3>
-          Interested in TUP CBT?
-        </h3>
-
-        <p>
-          Register your interest and our team
-          will contact you.
-        </p>
-
-        <button
-          class="cta-button application-trigger"
-          data-app="TUPS CBT"
-        >
-
-          Apply for CBT
-
-        </button>
-
-      </section>
-
-    </section>
-
+<section class="content-page">
+  <h1>TUPS CBT Software for Schools in Nigeria</h1>
+  <p>TUPS CBT is a browser-based computer-based testing platform developed for schools. It gives school administrators a workspace for managing examination activity, allows teachers to prepare and manage examinations for their assigned classes, and provides students with an examination room for completing assigned tests. The platform brings key examination activities into a school-managed digital environment.</p>
+  <section class="tups-app-gallery-section" aria-labelledby="cbt-gallery-heading">
+    <div class="tups-app-gallery-heading"><h2 id="cbt-gallery-heading">Explore the TUPS CBT Examination Platform</h2><p>These product views show the examination experience and the workspaces available to school teams.</p></div>
+    <div class="tups-app-gallery">
+      <article class="tups-app-card"><div class="tups-app-image"><img src="images/tups-cbt-software.jpg" alt="TUPS CBT software interface for managing computer-based examinations in schools" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>Digital Examination Management</h3><p>A central online workflow for schools to organise examinations and candidate activity.</p></div></article>
+      <article class="tups-app-card"><div class="tups-app-image"><img src="images/home-real-exam.webp" alt="Student using a computer-based examination interface" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>Student Examination Room</h3><p>Students access examinations assigned by their school through the TUPS CBT examination room.</p></div></article>
+      <article class="tups-app-card"><div class="tups-app-image"><img src="images/home-cbt.webp" alt="TUPS CBT platform access visual for school examinations" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>CBT Platform Access</h3><p>Authorised school users access the platform through a web browser.</p></div></article>
+      <article class="tups-app-card"><div class="tups-app-image"><img src="images/cbt%20sch%20admin%20dash.PNG" alt="TUPS CBT school administrator dashboard for managing a school's examination workspace" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>School Administrator Dashboard</h3><p>A school-level workspace for administrators to oversee examination activity and student records.</p></div></article>
+      <article class="tups-app-card"><div class="tups-app-image"><img src="images/cbt%20sch%20admin%20result%20panel.PNG" alt="TUPS CBT school administrator results panel" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>School Results Panel</h3><p>Review examination results and access assessment information from the school administration workspace.</p></div></article>
+      <article class="tups-app-card"><div class="tups-app-image"><img src="images/cbt%20teacher%20dash%20Result%20view.PNG" alt="TUPS CBT teacher dashboard showing an examination results view" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>Teacher Results View</h3><p>Teachers can review examination performance and result information for their assigned classes.</p></div></article>
+      <article class="tups-app-card"><div class="tups-app-image"><img src="images/cbt%20teacher%20question%20extraction.PNG" alt="TUPS CBT teacher question extraction interface" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>Teacher Question Preparation</h3><p>Question extraction tools support teachers as they prepare examination content.</p></div></article>
+    </div>
+  </section>
+  <h2>Tools for school administrators, teachers and students</h2>
+  <p>TUPS CBT organises access around school roles. Administrators manage the school workspace and candidate activity, teachers work with examinations and assigned classes, and students use the examination room to complete tests made available to them.</p>
+  <div class="content-grid">
+    <article class="content-card"><h3>Examination management</h3><p>Prepare and manage computer-based examinations in the school's digital workspace.</p></article>
+    <article class="content-card"><h3>Exam scheduling</h3><p>Organise examination sessions in line with the school's examination timetable.</p></article>
+    <article class="content-card"><h3>Candidate activity</h3><p>Use the administrator workspace to manage student records and view live candidate activity during examinations.</p></article>
+    <article class="content-card"><h3>Teacher examination tools</h3><p>Teachers can prepare examination content and manage tests for their assigned classes.</p></article>
+    <article class="content-card"><h3>Timed examination sessions</h3><p>The examination room displays the remaining time, question progress and a question navigator. Answers are saved automatically, and timed sessions submit when time expires.</p></article>
+    <article class="content-card"><h3>Examination records and results</h3><p>School teams can manage examination records and access student examination reports and result information.</p></article>
+  </div>
+  <h2>How computer-based testing can help your school</h2>
+  <p>Moving suitable examinations from paper to computer-based testing can reduce some recurring examination-production tasks and give school teams a clearer view of candidate activity. The actual savings depend on each school's examination format, existing equipment and operating arrangements. CBT does not remove every need for printing, equipment or maintenance.</p>
+  <div class="content-grid">
+    <article class="content-card"><h3>Monitor live candidates</h3><p>The school administrator's live-candidate view helps staff follow candidate activity during an examination.</p></article>
+    <article class="content-card"><h3>Reduce question-paper printing</h3><p>For examinations conducted online, schools may need fewer printed and photocopied question papers.</p></article>
+    <article class="content-card"><h3>Manage printing-related costs</h3><p>Reducing paper-based examination production may lower some paper, toner, cartridge and photocopying expenses.</p></article>
+    <article class="content-card"><h3>Reduce printing equipment workload</h3><p>When fewer examination papers need to be reproduced, printing equipment may experience less examination-related use and wear.</p></article>
+    <article class="content-card"><h3>Support multiple-choice marking</h3><p>Computer-based workflows can make objective multiple-choice assessment easier to process than manually marking every response.</p></article>
+    <article class="content-card"><h3>Prepare results more efficiently</h3><p>Digital examination records and result views can help school teams review performance without handling multiple paper scripts and records.</p></article>
+    <article class="content-card"><h3>Improve examination administration</h3><p>Role-based workspaces and candidate views help organise responsibilities across school administrators and teachers.</p></article>
+    <article class="content-card"><h3>Give teachers more time for teaching</h3><p>Reducing some examination preparation, paper handling and objective-marking tasks can free up teacher time for other academic responsibilities.</p></article>
+  </div>
+  <h2>Access the TUPS CBT platform</h2>
+  <p>Visit the TUPS CBT portal to learn more about the platform and its school workspaces. Schools interested in using the system can submit an enquiry through TUPS Technologies.</p>
+  <p><a href="https://cbt.tupstechnologies.com/" target="_blank" rel="noopener">Open the TUPS CBT portal</a></p>
+  <section class="cta-section"><h2>Interested in TUPS CBT?</h2><p>Register your school's interest and the TUPS team will contact you about the platform.</p><button class="cta-button application-trigger" data-app="TUPS CBT" type="button">Apply for CBT</button></section>
+</section>
   `,
 
 
@@ -1696,82 +1536,18 @@ const pages = {
   ======================================================== */
 
   advertisements: `
-
-    <section class="content-page">
-
-      <h1>
-        Client Schools Advertisements
-      </h1>
-
-      <p>
-        TUPS provides digital advertising
-        opportunities for partner schools to
-        showcase activities, events,
-        announcements and achievements.
-      </p>
-
-
-      <div class="content-grid">
-
-
-        <article class="content-card">
-
-          <div class="card-icon">
-            <i class="fa-solid fa-image"></i>
-          </div>
-
-          <h3>
-            School Activities
-          </h3>
-
-          <p>
-            Showcase school events, celebrations,
-            academic activities and special moments.
-          </p>
-
-        </article>
-
-
-        <article class="content-card">
-
-          <div class="card-icon">
-            <i class="fa-solid fa-bullhorn"></i>
-          </div>
-
-          <h3>
-            Promotional Campaigns
-          </h3>
-
-          <p>
-            Promote admissions, programmes and
-            important school announcements.
-          </p>
-
-        </article>
-
-
-        <article class="content-card">
-
-          <div class="card-icon">
-            <i class="fa-solid fa-share-nodes"></i>
-          </div>
-
-          <h3>
-            Digital Exposure
-          </h3>
-
-          <p>
-            Give your school activities greater
-            digital visibility.
-          </p>
-
-        </article>
-
-
-      </div>
-
-    </section>
-
+<section class="content-page">
+  <h1>School Advertising and Publicity for TUPS Partner Schools</h1>
+  <p>TUPS provides digital advertising opportunities for partner schools to showcase school activities, events, announcements and achievements. The advertisements area gives schools a place to present selected updates to visitors exploring the TUPS website and its partner-school network.</p>
+  <div class="content-grid">
+    <article class="content-card"><div class="card-icon"><i class="fa-solid fa-image"></i></div><h2>School Activities</h2><p>Showcase school events, celebrations, academic activities, competitions, special programmes and memorable moments from the school community.</p></article>
+    <article class="content-card"><div class="card-icon"><i class="fa-solid fa-bullhorn"></i></div><h2>Admissions and Promotional Campaigns</h2><p>Share admissions notices, school programmes, open-day information and important announcements that a school wants its audience to see.</p></article>
+    <article class="content-card"><div class="card-icon"><i class="fa-solid fa-share-nodes"></i></div><h2>Digital Exposure</h2><p>Present school news and updates in a digital format that can be viewed by parents, prospective families and other website visitors.</p></article>
+  </div>
+  <h2>What schools can showcase</h2><p>School publicity may include event highlights, academic milestones, student activities, school celebrations, admission information and notices about programmes. Clear images and concise descriptions help visitors understand what is happening and why it matters to the school community.</p>
+  <h2>How to enquire about school publicity</h2><p>Schools interested in being featured can contact TUPS Technologies and describe the activity, announcement or campaign they would like to share. Include the school name, a short description, relevant dates and suitable images where available. TUPS can then discuss the appropriate publicity arrangement.</p>
+  <p>Explore the <a href="/services/">other TUPS services</a> or <a href="/contact/">send an enquiry</a> about school advertising and publicity.</p>
+</section>
   `,
 
 
@@ -2031,119 +1807,17 @@ const pages = {
   ======================================================== */
 
   contact: `
-
-    <section class="content-page">
-
-      <h1>
-        Contact Us
-      </h1>
-
-      <p>
-        Have a question, need a service or want
-        your school to join TUPS? Get in touch.
-      </p>
-
-
-      <div class="content-grid">
-
-
-        <article class="content-card">
-
-          <div class="card-icon">
-            <i class="fa-solid fa-envelope"></i>
-          </div>
-
-          <h3>
-            Email
-          </h3>
-
-          <p>
-            tupstechnologies@gmail.com
-          </p>
-
-        </article>
-
-
-        <article class="content-card">
-
-          <div class="card-icon">
-            <i class="fa-solid fa-phone"></i>
-          </div>
-
-          <h3>
-            Phone
-          </h3>
-
-          <p>
-            Contact TUPS Technologies directly
-            for enquiries and support.
-          </p>
-
-        </article>
-
-
-        <article class="content-card">
-
-          <div class="card-icon">
-            <i class="fa-solid fa-globe"></i>
-          </div>
-
-          <h3>
-            School Management Portal
-          </h3>
-
-          <p>
-            www.tupstechnologies.com
-          </p>
-
-        </article>
-
-
-        <article class="content-card">
-
-          <div class="card-icon">
-            <i class="fa-solid fa-location-dot"></i>
-          </div>
-
-          <h3>
-            Location
-          </h3>
-
-          <p>
-            TUPS Technologies location and
-            interactive map will be displayed here.
-          </p>
-
-        </article>
-
-
-      </div>
-
-
-      <section class="cta-section">
-
-        <h3>
-          Let's Work Together
-        </h3>
-
-        <p>
-          Tell us what you need and we'll be
-          happy to discuss the best solution.
-        </p>
-
-        <button
-          class="cta-button application-trigger"
-          data-app="General Enquiry"
-        >
-
-          Send an Enquiry
-
-        </button>
-
-      </section>
-
-    </section>
-
+<section class="content-page">
+  <h1>Contact TUPS Technologies</h1>
+  <p>Contact TUPS Technologies about school management software, computer-based testing, school advertising, website design, graphics design and digital content creation. Schools can also use this page to ask about joining the TUPS partner network or to make a general enquiry.</p>
+  <div class="content-grid">
+    <article class="content-card"><div class="card-icon"><i class="fa-solid fa-envelope"></i></div><h2>Email</h2><p><a href="mailto:tupstechnologies@gmail.com">tupstechnologies@gmail.com</a></p><p>Send a message describing your school, organisation or project and the service you want to discuss.</p></article>
+    <article class="content-card"><div class="card-icon"><i class="fa-solid fa-school"></i></div><h2>School Technology Enquiries</h2><p>Ask about TUPS School Management, including student records, attendance, fees, results and parent–teacher communication.</p><p><a href="/services/school-management/">View School Management details</a></p></article>
+    <article class="content-card"><div class="card-icon"><i class="fa-solid fa-laptop"></i></div><h2>Computer-Based Testing</h2><p>Ask about TUPS CBT for school examinations, administrator workspaces, teacher examination tools and candidate activity.</p><p><a href="/cbt/">View TUPS CBT details</a></p></article>
+    <article class="content-card"><div class="card-icon"><i class="fa-solid fa-globe"></i></div><h2>Digital and Creative Services</h2><p>Discuss website design, graphics design, content creation or publicity for your school or organisation.</p><p><a href="/services/">Browse TUPS services</a></p></article>
+  </div>
+  <section class="cta-section"><h2>Let's Work Together</h2><p>Use the enquiry form to tell us what you need. To help us understand your request, include your school or organisation name, the service of interest and a brief description of the support you are seeking.</p><button class="cta-button application-trigger" data-app="General Enquiry" type="button">Send an Enquiry</button></section>
+</section>
   `,
 
 
@@ -2153,240 +1827,26 @@ const pages = {
   ======================================================== */
 
   faqs: `
-
-    <section class="content-page">
-
-      <h1>
-        Frequently Asked Questions
-      </h1>
-
-      <p>
-        Find answers to common questions about
-        TUPS Technologies, our software and
-        digital services.
-      </p>
-
-
-      <div class="faq-list">
-
-
-        <div class="faq-item">
-
-          <button class="faq-question">
-
-            What is TUPS School Management Software?
-
-            <i class="fa-solid fa-chevron-down"></i>
-
-          </button>
-
-          <div class="faq-answer">
-
-            <div class="faq-answer-inner">
-
-              TUPS School Management is a digital
-              school administration platform designed
-              to help schools manage student records,
-              results, communication, fees and other
-              school operations.
-
-            </div>
-
-          </div>
-
-        </div>
-
-
-
-        <div class="faq-item">
-
-          <button class="faq-question">
-
-            Who can use TUPS School Management?
-
-            <i class="fa-solid fa-chevron-down"></i>
-
-          </button>
-
-          <div class="faq-answer">
-
-            <div class="faq-answer-inner">
-
-              TUPS is designed for schools and their
-              administrators, teachers, students and
-              other authorised users.
-
-            </div>
-
-          </div>
-
-        </div>
-
-
-
-        <div class="faq-item">
-
-          <button class="faq-question">
-
-            What is TUP CBT?
-
-            <i class="fa-solid fa-chevron-down"></i>
-
-          </button>
-
-          <div class="faq-answer">
-
-            <div class="faq-answer-inner">
-
-              TUP CBT is the Computer Based Testing
-              platform developed by TUPS Technologies
-              for schools that want to conduct
-              computer-based examinations.
-
-            </div>
-
-          </div>
-
-        </div>
-
-
-
-        <div class="faq-item">
-
-          <button class="faq-question">
-
-            Can schools advertise their activities
-            through TUPS?
-
-            <i class="fa-solid fa-chevron-down"></i>
-
-          </button>
-
-          <div class="faq-answer">
-
-            <div class="faq-answer-inner">
-
-              Yes. TUPS provides advertising
-              opportunities for partner schools to
-              showcase school activities, events,
-              announcements and achievements.
-
-            </div>
-
-          </div>
-
-        </div>
-
-
-
-        <div class="faq-item">
-
-          <button class="faq-question">
-
-            Does TUPS design websites?
-
-            <i class="fa-solid fa-chevron-down"></i>
-
-          </button>
-
-          <div class="faq-answer">
-
-            <div class="faq-answer-inner">
-
-              Yes. TUPS provides website design and
-              development services for schools,
-              businesses and organisations.
-
-            </div>
-
-          </div>
-
-        </div>
-
-
-
-        <div class="faq-item">
-
-          <button class="faq-question">
-
-            Does TUPS provide graphics design?
-
-            <i class="fa-solid fa-chevron-down"></i>
-
-          </button>
-
-          <div class="faq-answer">
-
-            <div class="faq-answer-inner">
-
-              Yes. Graphics design services include
-              promotional materials, flyers, posters,
-              branding and other digital graphics.
-
-            </div>
-
-          </div>
-
-        </div>
-
-
-
-        <div class="faq-item">
-
-          <button class="faq-question">
-
-            How can my school subscribe to TUPS?
-
-            <i class="fa-solid fa-chevron-down"></i>
-
-          </button>
-
-          <div class="faq-answer">
-
-            <div class="faq-answer-inner">
-
-              Select "Subscribe to Our Apps" in the
-              website header and choose the product
-              you are interested in. You can then
-              complete the application form.
-
-            </div>
-
-          </div>
-
-        </div>
-
-
-
-        <div class="faq-item">
-
-          <button class="faq-question">
-
-            How can I contact TUPS Technologies?
-
-            <i class="fa-solid fa-chevron-down"></i>
-
-          </button>
-
-          <div class="faq-answer">
-
-            <div class="faq-answer-inner">
-
-              You can contact TUPS through the
-              Contact Us section, email or the
-              available social media channels.
-
-            </div>
-
-          </div>
-
-        </div>
-
-
-      </div>
-
-    </section>
-
+<section class="content-page">
+  <h1>Frequently Asked Questions About TUPS Technologies</h1>
+  <p>Find answers to common questions about TUPS School Management, TUPS CBT, school advertising and the digital services offered by TUPS Technologies. If your question is not covered here, use the <a href="/contact/">Contact page</a> to send an enquiry.</p>
+  <div class="faq-list">
+    <div class="faq-item"><button class="faq-question" type="button">What is TUPS School Management Software?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">TUPS School Management is a digital school administration platform designed to help schools organise student records, attendance, school fees, financial information, result computation, digital results, announcements and parent–teacher communication.</div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button">Who can use TUPS School Management?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">The platform is designed for schools and their authorised users, including administrators, teachers, students and parents. Access is organised around the information and activities relevant to each user.</div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button">What is TUPS CBT?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">TUPS CBT is a browser-based computer-based testing platform developed for schools. It supports school examination management, teacher examination preparation, candidate activity and examination result review.</div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button">Can school administrators monitor candidates during an examination?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">The TUPS CBT school administrator workspace includes a live-candidate view that helps school staff follow candidate activity during an examination.</div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button">Can teachers prepare examinations with TUPS CBT?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">Teachers can work with their assigned classes and use the platform's examination preparation tools to create and manage examinations for their students.</div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button">Does TUPS CBT support timed examinations?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">The examination room displays the remaining time, question progress and a question navigator. Answers are saved automatically, and timed sessions submit when the time expires.</div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button">Can schools reduce paper use with computer-based testing?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">For examinations conducted online, schools may need fewer printed and photocopied question papers. Actual savings depend on the school's examination arrangements, and CBT does not remove every need for printing or equipment.</div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button">Can schools advertise their activities through TUPS?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">TUPS provides digital publicity opportunities for partner schools to showcase activities, events, announcements, admissions information and achievements.</div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button">Does TUPS design websites?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">Yes. TUPS provides website design and development services for schools, businesses, organisations and personal brands.</div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button">What does the graphics design service cover?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">The service includes visual design for branding, flyers, posters, announcements, promotional campaigns and other communication materials for schools and organisations.</div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button">What is included in digital content creation?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">TUPS creates visual, written and social content to help schools and organisations communicate activities, announcements, services and campaigns.</div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button">How can my school enquire about TUPS services?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">Use the enquiry form on the Contact page or email tupstechnologies@gmail.com. Include your school name, the service you are interested in and a short description of your requirements.</div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button">How can my school access the TUPS applications?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">Use the application links on the relevant product pages to visit the TUPS School Management or TUPS CBT portal. You can also submit an enquiry to discuss your school's interest.</div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button">How can I contact TUPS Technologies?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">Email tupstechnologies@gmail.com or use the enquiry form on the Contact page to send a message about a product or service.</div></div></div>
+  </div>
+</section>
   `
 
 };
