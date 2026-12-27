@@ -7246,3 +7246,92 @@ linear-gradient(
 .testimonial-photo-label small{display:block;margin-top:7px;color:#65737c;font-size:.78rem;font-weight:400;line-height:1.5}
 .testimonial-submit-form input[type=file]{padding:9px;background:#fff;cursor:pointer}
 @media(max-width:640px){.testimonial-photo{width:76px;height:76px}.testimonial-photo-label{padding:12px}}
+
+
+/* =========================================================
+   CLIENT TESTIMONIAL CAROUSEL
+========================================================= */
+.testimonial-list {
+  display: block;
+  width: 100%;
+}
+.testimonial-slider {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto 30px;
+}
+.testimonial-viewport {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 14px;
+}
+.testimonial-track {
+  display: flex;
+  width: 100%;
+  transition: transform .55s ease;
+  will-change: transform;
+}
+.testimonial-track .testimonial-slide {
+  flex: 0 0 100%;
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.testimonial-slider-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 18px;
+}
+.testimonial-arrow {
+  display: inline-flex;
+  width: 40px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--tups-blue);
+  border-radius: 50%;
+  background: var(--tups-black);
+  color: var(--tups-blue);
+  transition: background .2s ease, color .2s ease, transform .2s ease;
+}
+.testimonial-arrow:hover {
+  background: var(--tups-blue);
+  color: var(--tups-black);
+  transform: translateY(-2px);
+}
+.testimonial-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+}
+.testimonial-dot {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #b9c6ce;
+  cursor: pointer;
+  transition: background .2s ease, transform .2s ease;
+}
+.testimonial-dot.active {
+  background: var(--tups-blue-dark);
+  transform: scale(1.25);
+}
+.testimonial-arrow:focus-visible,
+.testimonial-dot:focus-visible {
+  outline: 3px solid var(--tups-blue);
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .testimonial-track,
+  .testimonial-arrow,
+  .testimonial-dot {
+    transition: none;
+  }
+}
