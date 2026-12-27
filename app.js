@@ -1486,48 +1486,75 @@ const pages = {
 
   cbt: `
 <section class="content-page">
-  <h1>TUPS CBT Software for Schools in Nigeria</h1>
-  <p>TUPS CBT is a browser-based computer-based testing platform developed for schools. It gives school administrators a workspace for managing examination activity, allows teachers to prepare and manage examinations for their assigned classes, and provides students with an examination room for completing assigned tests. The platform brings key examination activities into a school-managed digital environment.</p>
+  <h1>CBT Platform in Nigeria for Schools</h1>
+  <p>TUPS CBT is a computer-based test platform for Nigerian schools that want to manage examinations online. The browser-based examination software gives each school a dedicated workspace, helps teachers prepare and manage tests for their assigned classes, and allows students to complete examinations in a structured online examination room. School administrators can oversee candidate activity and access examination records and results from the school workspace.</p>
+  <p>Whether your school is moving from paper-based tests or improving an existing digital examination process, TUPS CBT brings important examination tasks into one organised platform. Learn about our <a href="/services/school-management/">school management software</a> or <a href="/contact/">contact TUPS Technologies</a> to discuss your school's requirements.</p>
+
   <section class="tups-app-gallery-section" aria-labelledby="cbt-gallery-heading">
     <div class="tups-app-gallery-heading"><h2 id="cbt-gallery-heading">Explore the TUPS CBT Examination Platform</h2><p>These product views show the examination experience and the workspaces available to school teams.</p></div>
     <div class="tups-app-gallery">
-      <article class="tups-app-card"><div class="tups-app-image"><img src="images/home-real-exam.webp" alt="Student using a computer-based examination interface" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>Student Examination Room</h3><p>Students access examinations assigned by their school through the TUPS CBT examination room.</p></div></article>
-      <article class="tups-app-card"><div class="tups-app-image"><img src="images/home-cbt.webp" alt="TUPS CBT platform access visual for school examinations" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>CBT Platform Access</h3><p>Authorised school users access the platform through a web browser.</p></div></article>
-      <article class="tups-app-card"><div class="tups-app-image"><img src="images/cbt%20sch%20admin%20dash.PNG" alt="TUPS CBT school administrator dashboard for managing a school's examination workspace" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>School Administrator Dashboard</h3><p>A school-level workspace for administrators to oversee examination activity and student records.</p></div></article>
-      <article class="tups-app-card"><div class="tups-app-image"><img src="images/cbt%20sch%20admin%20result%20panel.PNG" alt="TUPS CBT school administrator results panel" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>School Results Panel</h3><p>Review examination results and access assessment information from the school administration workspace.</p></div></article>
-      <article class="tups-app-card"><div class="tups-app-image"><img src="images/cbt%20teacher%20dash%20Result%20view.PNG" alt="TUPS CBT teacher dashboard showing an examination results view" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>Teacher Results View</h3><p>Teachers can review examination performance and result information for their assigned classes.</p></div></article>
-      <article class="tups-app-card"><div class="tups-app-image"><img src="images/cbt%20teacher%20question%20extraction.PNG" alt="TUPS CBT teacher question extraction interface" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>Teacher Question Preparation</h3><p>Question extraction tools support teachers as they prepare examination content.</p></div></article>
+      <article class="tups-app-card"><div class="tups-app-image"><img src="images/home-real-exam.webp" alt="Student using the TUPS CBT computer-based examination room" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>Student Examination Room</h3><p>Students access examinations assigned by their school through the TUPS CBT examination room.</p></div></article>
+      <article class="tups-app-card"><div class="tups-app-image"><img src="images/home-cbt.webp" alt="TUPS CBT online examination platform for Nigerian schools" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>CBT Platform Access</h3><p>Authorised school users access the platform through a web browser on supported devices.</p></div></article>
+      <article class="tups-app-card"><div class="tups-app-image"><img src="images/cbt%20sch%20admin%20dash.PNG" alt="TUPS CBT school administrator dashboard for managing examination workspaces" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>School Administrator Dashboard</h3><p>A school-level workspace for administrators to oversee examination activity and student records.</p></div></article>
+      <article class="tups-app-card"><div class="tups-app-image"><img src="images/cbt%20sch%20admin%20result%20panel.PNG" alt="TUPS CBT school administrator examination results panel" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>School Results Panel</h3><p>Review examination results and access assessment information from the school administration workspace.</p></div></article>
+      <article class="tups-app-card"><div class="tups-app-image"><img src="images/cbt%20teacher%20dash%20Result%20view.PNG" alt="TUPS CBT teacher dashboard displaying examination results" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>Teacher Results View</h3><p>Teachers can review examination performance and result information for their assigned classes.</p></div></article>
+      <article class="tups-app-card"><div class="tups-app-image"><img src="images/cbt%20teacher%20question%20extraction.PNG" alt="TUPS CBT teacher question preparation and extraction interface" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>Teacher Question Preparation</h3><p>Question extraction tools support teachers as they prepare examination content.</p></div></article>
     </div>
   </section>
-  <h2>Tools for school administrators, teachers and students</h2>
-  <p>TUPS CBT organises access around school roles. Administrators manage the school workspace and candidate activity, teachers work with examinations and assigned classes, and students use the examination room to complete tests made available to them.</p>
+
+  <h2>Online examination software for school administrators, teachers and students</h2>
+  <p>TUPS CBT organises examination access around school roles. Administrators manage the school workspace and candidate activity, teachers work with examinations and assigned classes, and students use the examination room to complete tests made available to them.</p>
   <div class="content-grid">
-    <article class="content-card"><h3>Examination management</h3><p>Prepare and manage computer-based examinations in the school's digital workspace.</p></article>
+    <article class="content-card"><h3>School workspace administration</h3><p>School administrators manage their school's workspace, student records and examination activity.</p></article>
+    <article class="content-card"><h3>Teacher-managed examinations</h3><p>Teachers prepare and manage examinations for the classes assigned to them.</p></article>
     <article class="content-card"><h3>Exam scheduling</h3><p>Organise examination sessions in line with the school's examination timetable.</p></article>
-    <article class="content-card"><h3>Candidate activity</h3><p>Use the administrator workspace to manage student records and view live candidate activity during examinations.</p></article>
-    <article class="content-card"><h3>Teacher examination tools</h3><p>Teachers can prepare examination content and manage tests for their assigned classes.</p></article>
-    <article class="content-card"><h3>Timed examination sessions</h3><p>The examination room displays the remaining time, question progress and a question navigator. Answers are saved automatically, and timed sessions submit when time expires.</p></article>
+    <article class="content-card"><h3>Live candidate monitoring</h3><p>Use the administrator workspace to view candidate activity during ongoing examination sessions.</p></article>
+    <article class="content-card"><h3>Timed examination sessions</h3><p>The examination room displays remaining time, question progress and a question navigator. Answers are saved automatically, and timed sessions submit when time expires.</p></article>
     <article class="content-card"><h3>Examination records and results</h3><p>School teams can manage examination records and access student examination reports and result information.</p></article>
   </div>
-  <h2>How computer-based testing can help your school</h2>
-  <p>Moving suitable examinations from paper to computer-based testing can reduce some recurring examination-production tasks and give school teams a clearer view of candidate activity. The actual savings depend on each school's examination format, existing equipment and operating arrangements. CBT does not remove every need for printing, equipment or maintenance.</p>
+
+  <section aria-labelledby="cbt-process-heading">
+    <h2 id="cbt-process-heading">How schools use the TUPS CBT platform</h2>
+    <p>The computer-based testing process is organised around the responsibilities of the school, its teachers and its candidates.</p>
+    <div class="content-grid">
+      <article class="content-card"><h3>1. Set up the school workspace</h3><p>The school administrator manages the school workspace and the student and teacher records needed for examination activity.</p></article>
+      <article class="content-card"><h3>2. Prepare and manage examinations</h3><p>Teachers create and manage examinations for their assigned classes, while the school organises the examination sessions.</p></article>
+      <article class="content-card"><h3>3. Candidates take their examinations</h3><p>Students sign in to access examinations made available to them. During timed sessions, the examination room shows the remaining time and saves answers automatically.</p></article>
+      <article class="content-card"><h3>4. Review examination activity and results</h3><p>School administrators can monitor live candidate activity and school teams can access examination records and student result information.</p></article>
+    </div>
+  </section>
+
+  <h2>Benefits of computer-based testing for Nigerian schools</h2>
+  <p>Moving suitable examinations from paper to computer-based testing can reduce some recurring examination-production tasks and give school teams a clearer view of candidate activity. Actual savings depend on each school's examination format, candidate numbers, existing equipment and operating arrangements. CBT does not remove every need for printing, equipment or maintenance.</p>
   <div class="content-grid">
     <article class="content-card"><h3>Monitor live candidates</h3><p>The school administrator's live-candidate view helps staff follow candidate activity during an examination.</p></article>
     <article class="content-card"><h3>Reduce question-paper printing</h3><p>For examinations conducted online, schools may need fewer printed and photocopied question papers.</p></article>
     <article class="content-card"><h3>Manage printing-related costs</h3><p>Reducing paper-based examination production may lower some paper, toner, cartridge and photocopying expenses.</p></article>
-    <article class="content-card"><h3>Reduce printing equipment workload</h3><p>When fewer examination papers need to be reproduced, printing equipment may experience less examination-related use and wear.</p></article>
-    <article class="content-card"><h3>Support multiple-choice marking</h3><p>Computer-based workflows can make objective multiple-choice assessment easier to process than manually marking every response.</p></article>
+    <article class="content-card"><h3>Support objective marking</h3><p>Computer-based workflows can make objective multiple-choice assessment easier to process than manually marking every response.</p></article>
     <article class="content-card"><h3>Prepare results more efficiently</h3><p>Digital examination records and result views can help school teams review performance without handling multiple paper scripts and records.</p></article>
-    <article class="content-card"><h3>Improve examination administration</h3><p>Role-based workspaces and candidate views help organise responsibilities across school administrators and teachers.</p></article>
-    <article class="content-card"><h3>Give teachers more time for teaching</h3><p>Reducing some examination preparation, paper handling and objective-marking tasks can free up teacher time for other academic responsibilities.</p></article>
+    <article class="content-card"><h3>Organise examination administration</h3><p>Role-based workspaces and candidate views help organise responsibilities across school administrators and teachers.</p></article>
   </div>
+
+  <section aria-labelledby="cbt-faq-heading">
+    <h2 id="cbt-faq-heading">TUPS CBT platform: frequently asked questions</h2>
+    <h3>What is TUPS CBT?</h3>
+    <p>TUPS CBT is an online computer-based testing platform that helps schools manage examination workspaces, teacher-managed tests, candidate activity and examination records.</p>
+    <h3>Can schools access TUPS CBT online?</h3>
+    <p>Yes. TUPS CBT is browser-based and authorised users access the platform online through the TUPS CBT portal.</p>
+    <h3>Which devices are supported?</h3>
+    <p>TUPS CBT is designed for laptops, desktop computers and tablets. Mobile phones are not currently supported for the examination platform.</p>
+    <h3>Does the examination room save student answers?</h3>
+    <p>Answers are saved automatically during an examination. Timed examination sessions submit when the allocated time expires.</p>
+    <h3>Who uses the TUPS CBT platform?</h3>
+    <p>School administrators manage the school workspace and candidate activity, teachers prepare and manage examinations for their assigned classes, and students complete examinations made available to them.</p>
+  </section>
+
   <h2>Access the TUPS CBT platform</h2>
-  <p>Visit the TUPS CBT portal to learn more about the platform and its school workspaces. Schools interested in using the system can submit an enquiry through TUPS Technologies.</p>
-  <p><a href="https://cbt.tupstechnologies.com/" target="_blank" rel="noopener">Open the TUPS CBT portal</a></p>
+  <p>Visit the TUPS CBT portal to learn more about the platform and its school workspaces. If your school is looking for CBT software in Nigeria, <a href="/contact/">contact TUPS Technologies</a> to discuss your requirements. You can also explore our <a href="/services/">other school and digital services</a>.</p>
+  <p><a href="https://cbt.tupstechnologies.com/" target="_blank" rel="noopener noreferrer">Open the TUPS CBT portal</a></p>
   <section class="cta-section"><h2>Interested in TUPS CBT?</h2><p>Register your school's interest and the TUPS team will contact you about the platform.</p><button class="cta-button application-trigger" data-app="TUPS CBT" type="button">Apply for CBT</button></section>
 </section>
   `,
-
 
 
   /* =======================================================
@@ -1950,8 +1977,8 @@ const SEO_ROUTE_CONFIG = {
   },
   "cbt": {
     "path": "/cbt/",
-    "title": "TUPS CBT Software for Schools in Nigeria | Online Exams",
-    "description": "TUPS CBT is online examination software for Nigerian schools, helping administrators manage school workspaces, teachers create examinations, and monitor candidates through a browser-based testing platform.",
+    "title": "CBT Platform in Nigeria for Schools | TUPS CBT",
+    "description": "TUPS CBT is a computer-based test platform for Nigerian schools. Manage school workspaces, teacher-led exams, live candidates and student results online.",
     "image": "/images/home-cbt.webp"
   },
   "advertisements": {
