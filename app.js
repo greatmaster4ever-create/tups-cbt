@@ -173,7 +173,7 @@ const pages = {
           </span>
 
           <h1>
-            Partner School's Activities &amp; Publicity
+            School Management and CBT Solutions for Nigerian Schools
           </h1>
 
           <p>
@@ -1950,8 +1950,8 @@ const SEO_ROUTE_CONFIG = {
   },
   "cbt": {
     "path": "/cbt/",
-    "title": "TUPS CBT | Computer-Based Testing for Schools",
-    "description": "Discover TUPS CBT, a computer-based testing platform developed by TUPS Technologies to help schools conduct structured online examinations.",
+    "title": "TUPS CBT Software for Schools in Nigeria | Online Exams",
+    "description": "TUPS CBT is online examination software for Nigerian schools, helping administrators manage school workspaces, teachers create examinations, and monitor candidates through a browser-based testing platform.",
     "image": "/images/home-cbt.webp"
   },
   "advertisements": {
@@ -1972,8 +1972,8 @@ const SEO_ROUTE_CONFIG = {
   },
   "school-management": {
     "path": "/services/school-management/",
-    "title": "TUPS School Management App | TUPS Technologies",
-    "description": "Explore TUPS School Management App, a digital platform designed to help schools manage administrative, academic and communication activities, including student information, attendance, fees and results.",
+    "title": "TUPS School Management Software for Nigerian Schools",
+    "description": "TUPS School Management is school management software for Nigerian schools, supporting student records, attendance, school fees, financial monitoring, result computation and parent–teacher communication.",
     "image": "/images/mobile.jpg"
   },
   "web-design": {
