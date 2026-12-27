@@ -1011,10 +1011,11 @@ const pages = {
       </h1>
 
       <p>
-        TUPS School Management is a digital
-        platform designed to help schools manage
-        important administrative, academic and
-        communication activities.
+        TUPS School Management App is a digital school management system for
+        Nigerian schools. It brings key administrative, academic and parent
+        communication activities into one platform, with tools for organising
+        student records, recording attendance, managing school fee information,
+        monitoring finances, computing results and sharing school announcements.
       </p>
 
 
@@ -1450,6 +1451,36 @@ const pages = {
 
       </section>
 
+
+      <section class="school-management-faq" aria-labelledby="school-management-faq-title">
+        <h2 id="school-management-faq-title">Frequently Asked Questions About School Management Software</h2>
+        <div class="content-grid">
+          <article class="content-card">
+            <h3>What is TUPS School Management?</h3>
+            <p>It is a web-based school management platform that helps Nigerian schools organise student information, attendance, school fee records, academic results and communication.</p>
+          </article>
+          <article class="content-card">
+            <h3>Which school activities can it support?</h3>
+            <p>The available modules cover student information, attendance recording, fee and financial monitoring, result computation, digital result access, announcements and parent–teacher communication.</p>
+          </article>
+          <article class="content-card">
+            <h3>Can parents access school information?</h3>
+            <p>Yes. The platform includes a parent-facing area for relevant student information, school updates, announcements and communication.</p>
+          </article>
+          <article class="content-card">
+            <h3>Does the platform include attendance and result tools?</h3>
+            <p>Yes. Schools can record student arrival and departure, manage report-card templates and broadsheet records, and use the programmed result workflow.</p>
+          </article>
+          <article class="content-card">
+            <h3>How can a school enquire about TUPS School Management?</h3>
+            <p>Use the application enquiry button on this page to send your school's interest to TUPS Technologies, or visit the School Management portal.</p>
+          </article>
+          <article class="content-card">
+            <h3>Where can I learn about TUPS CBT?</h3>
+            <p>Visit the <a href="/cbt/">TUPS CBT platform page</a> to learn about the separate computer-based examination solution.</p>
+          </article>
+        </div>
+      </section>
 
       <section class="cta-section">
 
