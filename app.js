@@ -1491,7 +1491,6 @@ const pages = {
   <section class="tups-app-gallery-section" aria-labelledby="cbt-gallery-heading">
     <div class="tups-app-gallery-heading"><h2 id="cbt-gallery-heading">Explore the TUPS CBT Examination Platform</h2><p>These product views show the examination experience and the workspaces available to school teams.</p></div>
     <div class="tups-app-gallery">
-      <article class="tups-app-card"><div class="tups-app-image"><img src="images/tups-cbt-software.jpg" alt="TUPS CBT software interface for managing computer-based examinations in schools" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>Digital Examination Management</h3><p>A central online workflow for schools to organise examinations and candidate activity.</p></div></article>
       <article class="tups-app-card"><div class="tups-app-image"><img src="images/home-real-exam.webp" alt="Student using a computer-based examination interface" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>Student Examination Room</h3><p>Students access examinations assigned by their school through the TUPS CBT examination room.</p></div></article>
       <article class="tups-app-card"><div class="tups-app-image"><img src="images/home-cbt.webp" alt="TUPS CBT platform access visual for school examinations" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>CBT Platform Access</h3><p>Authorised school users access the platform through a web browser.</p></div></article>
       <article class="tups-app-card"><div class="tups-app-image"><img src="images/cbt%20sch%20admin%20dash.PNG" alt="TUPS CBT school administrator dashboard for managing a school's examination workspace" loading="lazy" decoding="async"></div><div class="tups-app-info"><h3>School Administrator Dashboard</h3><p>A school-level workspace for administrators to oversee examination activity and student records.</p></div></article>
@@ -2433,6 +2432,68 @@ function initializePageFeatures() {
 
   initializeApplicationButtons();
 
+  initializeCBTImageLightbox();
+
+}
+
+/* =========================================================
+   CBT GALLERY IMAGE LIGHTBOX
+========================================================= */
+
+function initializeCBTImageLightbox() {
+  const galleryImages = document.querySelectorAll(".tups-app-gallery .tups-app-image img");
+  if (!galleryImages.length) return;
+
+  let lightbox = document.getElementById("tups-image-lightbox");
+  if (!lightbox) {
+    lightbox = document.createElement("div");
+    lightbox.id = "tups-image-lightbox";
+    lightbox.className = "tups-image-lightbox";
+    lightbox.setAttribute("role", "dialog");
+    lightbox.setAttribute("aria-modal", "true");
+    lightbox.setAttribute("aria-label", "Full-screen CBT gallery image");
+    lightbox.innerHTML = '<button class="tups-image-lightbox-close" type="button" aria-label="Close image">&times;</button><img class="tups-image-lightbox-preview" alt="">';
+    document.body.appendChild(lightbox);
+
+    const closeLightbox = () => {
+      lightbox.classList.remove("show");
+      document.body.classList.remove("tups-image-lightbox-open");
+      const preview = lightbox.querySelector(".tups-image-lightbox-preview");
+      preview.removeAttribute("src");
+      preview.alt = "";
+    };
+
+    lightbox.querySelector(".tups-image-lightbox-close").addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", event => {
+      if (event.target === lightbox) closeLightbox();
+    });
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape" && lightbox.classList.contains("show")) closeLightbox();
+    });
+  }
+
+  galleryImages.forEach(image => {
+    image.setAttribute("tabindex", "0");
+    image.setAttribute("role", "button");
+    image.setAttribute("aria-label", "View " + (image.alt || "gallery image") + " full screen");
+
+    const openImage = () => {
+      const preview = lightbox.querySelector(".tups-image-lightbox-preview");
+      preview.src = image.currentSrc || image.src;
+      preview.alt = image.alt || "TUPS CBT gallery image";
+      lightbox.classList.add("show");
+      document.body.classList.add("tups-image-lightbox-open");
+      lightbox.querySelector(".tups-image-lightbox-close").focus();
+    };
+
+    image.onclick = openImage;
+    image.onkeydown = event => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        openImage();
+      }
+    };
+  });
 }
 
 
