@@ -1486,7 +1486,7 @@ const pages = {
 
   cbt: `
 <section class="content-page">
-  <h1>CBT Platform in Nigeria for Schools | TUPS CBT</h1>
+  <h1>CBT Platform in Nigeria for Schools</h1>
   <p>TUPS CBT is a computer-based test platform for Nigerian schools that want to manage examinations online. The browser-based examination software gives each school a dedicated workspace, helps teachers prepare and manage tests for their assigned classes, and allows students to complete examinations in a structured online examination room. School administrators can oversee candidate activity and access examination records and results from the school workspace.</p>
   <p>Whether your school is moving from paper-based tests or improving an existing digital examination process, TUPS CBT brings important examination tasks into one organised platform. Learn about our <a href="/services/school-management/">school management software</a> or <a href="/contact/">contact TUPS Technologies</a> to discuss your school's requirements.</p>
 
