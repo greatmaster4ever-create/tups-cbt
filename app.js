@@ -414,6 +414,7 @@ const pages = {
             Manage important school operations
             through an integrated digital platform.
           </p>
+          <p><a href="/services/school-management/">Explore TUPS School Management</a></p>
 
         </article>
 
@@ -435,6 +436,7 @@ const pages = {
             Deliver computer-based examinations
             using a dedicated CBT environment.
           </p>
+          <p><a href="/cbt/">Explore the TUPS CBT platform</a></p>
 
         </article>
 
@@ -969,7 +971,7 @@ const pages = {
     <article class="content-card"><div class="card-icon"><i class="fa-solid fa-pen-nib"></i></div><h3>Graphics Design</h3><p>Communicate information visually through branding materials, flyers, posters, announcements and campaign graphics for schools and organisations.</p><p><a href="/services/graphics-design/">Explore Graphics Design</a></p></article>
     <article class="content-card"><div class="card-icon"><i class="fa-solid fa-photo-film"></i></div><h3>Digital Content Creation</h3><p>Prepare visual, written and social content that helps organisations explain their activities, share updates and communicate with their audiences.</p><p><a href="/services/content-creation/">Explore Content Creation</a></p></article>
   </div>
-  <section class="cta-section"><h2>Discuss a TUPS Service</h2><p>Tell us about your school, organisation or project and the service you are interested in. Our enquiry form provides a direct way to share the details with TUPS Technologies.</p><button class="cta-button application-trigger" data-app="General Enquiry" type="button">Make an Enquiry</button></section>
+  <section class="cta-section"><h2>Discuss a TUPS Service</h2><p>Tell us about your school, organisation or project and the service you are interested in. Our enquiry form provides a direct way to share the details with TUPS Technologies.</p><p>Read the <a href="/faqs/">TUPS frequently asked questions</a> or <a href="/contact/">contact our team</a> for more information.</p><button class="cta-button application-trigger" data-app="General Enquiry" type="button">Make an Enquiry</button></section>
 </section>
   `,
 
@@ -1018,6 +1020,11 @@ const pages = {
         monitoring finances, computing results and sharing school announcements.
       </p>
 
+      <p>
+        Explore our <a href="/cbt/">computer-based testing platform for schools</a>,
+        read the <a href="/faqs/">TUPS FAQs</a>, or
+        <a href="/contact/">contact TUPS Technologies</a> about your school's requirements.
+      </p>
 
       <!-- =================================================
            TUPS SCHOOL MANAGEMENT APP
@@ -1492,6 +1499,11 @@ const pages = {
           Contact us to learn how your school
           can become a TUPS partner.
         </p>
+        <p>
+          You can also explore <a href="/cbt/">TUPS CBT</a>,
+          browse our <a href="/faqs/">frequently asked questions</a>,
+          or visit the <a href="/contact/">Contact page</a>.
+        </p>
 
         <button
           class="cta-button application-trigger"
@@ -1519,7 +1531,7 @@ const pages = {
 <section class="content-page">
   <h1>CBT Platform in Nigeria for Schools</h1>
   <p>TUPS CBT is a computer-based test platform for Nigerian schools that want to manage examinations online. The browser-based examination software gives each school a dedicated workspace, helps teachers prepare and manage tests for their assigned classes, and allows students to complete examinations in a structured online examination room. School administrators can oversee candidate activity and access examination records and results from the school workspace.</p>
-  <p>Whether your school is moving from paper-based tests or improving an existing digital examination process, TUPS CBT brings important examination tasks into one organised platform. Learn about our <a href="/services/school-management/">school management software</a> or <a href="/contact/">contact TUPS Technologies</a> to discuss your school's requirements.</p>
+  <p>Whether your school is moving from paper-based tests or improving an existing digital examination process, TUPS CBT brings important examination tasks into one organised platform. Learn about our <a href="/services/school-management/">school management software</a>, read the <a href="/faqs/">TUPS FAQs</a>, or <a href="/contact/">contact TUPS Technologies</a> to discuss your school's requirements.</p>
 
   <section class="tups-app-gallery-section" aria-labelledby="cbt-gallery-heading">
     <div class="tups-app-gallery-heading"><h2 id="cbt-gallery-heading">Explore the TUPS CBT Examination Platform</h2><p>These product views show the examination experience and the workspaces available to school teams.</p></div>
@@ -1889,25 +1901,25 @@ const pages = {
   <p>Find answers to common questions about TUPS School Management, TUPS CBT, school advertising and the digital services offered by TUPS Technologies. If your question is not covered here, use the <a href="/contact/">Contact page</a> to send an enquiry.</p>
   <h2 class="faq-section-heading">General TUPS Questions</h2>
   <div class="faq-list">
-    <div class="faq-item"><button class="faq-question" type="button">What is TUPS School Management Software?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">TUPS School Management is a digital school administration platform designed to help schools organise student records, attendance, school fees, financial information, result computation, digital results, announcements and parent–teacher communication.</div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button">What is TUPS School Management Software?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">TUPS School Management is a digital school administration platform designed to help schools organise student records, attendance, school fees, financial information, result computation, digital results, announcements and parent–teacher communication. Explore the <a href="/services/school-management/">TUPS School Management page</a>.</div></div></div>
     <div class="faq-item"><button class="faq-question" type="button">Who can use TUPS School Management?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">The platform is designed for schools and their authorised users, including administrators, teachers, students and parents. Access is organised around the information and activities relevant to each user.</div></div></div>
-    <div class="faq-item"><button class="faq-question" type="button">What is TUPS CBT?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">TUPS CBT is a browser-based computer-based testing platform developed for schools. It supports school examination management, teacher examination preparation, candidate activity and examination result review.</div></div></div>
-    <div class="faq-item"><button class="faq-question" type="button">Can school administrators monitor candidates during an examination?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">The TUPS CBT school administrator workspace includes a live-candidate view that helps school staff follow candidate activity during an examination.</div></div></div>
-    <div class="faq-item"><button class="faq-question" type="button">Can teachers prepare examinations with TUPS CBT?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">Teachers can work with their assigned classes and use the platform's examination preparation tools to create and manage examinations for their students.</div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button">What is TUPS CBT?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">TUPS CBT is a browser-based computer-based testing platform developed for schools. It supports school examination management, teacher examination preparation, candidate activity and examination result review. Learn more on the <a href="/cbt/">TUPS CBT platform page</a>.</div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button">Can school administrators monitor candidates during an examination?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">The TUPS CBT school administrator workspace includes a live-candidate view that helps school staff follow candidate activity during an examination. Explore the <a href="/cbt/">CBT features for schools</a>.</div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button">Can teachers prepare examinations with TUPS CBT?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">Teachers can work with their assigned classes and use the platform's examination preparation tools to create and manage examinations for their students. See the <a href="/cbt/">TUPS CBT platform details</a>.</div></div></div>
     <div class="faq-item"><button class="faq-question" type="button">Does TUPS CBT support timed examinations?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">The examination room displays the remaining time, question progress and a question navigator. Answers are saved automatically, and timed sessions submit when the time expires.</div></div></div>
     <div class="faq-item"><button class="faq-question" type="button">Can schools reduce paper use with computer-based testing?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">For examinations conducted online, schools may need fewer printed and photocopied question papers. Actual savings depend on the school's examination arrangements, and CBT does not remove every need for printing or equipment.</div></div></div>
-    <div class="faq-item"><button class="faq-question" type="button">Can schools advertise their activities through TUPS?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">TUPS provides digital publicity opportunities for partner schools to showcase activities, events, announcements, admissions information and achievements.</div></div></div>
-    <div class="faq-item"><button class="faq-question" type="button">Does TUPS design websites?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">Yes. TUPS provides website design and development services for schools, businesses, organisations and personal brands.</div></div></div>
-    <div class="faq-item"><button class="faq-question" type="button">What does the graphics design service cover?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">The service includes visual design for branding, flyers, posters, announcements, promotional campaigns and other communication materials for schools and organisations.</div></div></div>
-    <div class="faq-item"><button class="faq-question" type="button">What is included in digital content creation?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">TUPS creates visual, written and social content to help schools and organisations communicate activities, announcements, services and campaigns.</div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button">Can schools advertise their activities through TUPS?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">TUPS provides digital publicity opportunities for partner schools to showcase activities, events, announcements, admissions information and achievements. Visit <a href="/advertisements/">School Advertising and Publicity</a>.</div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button">Does TUPS design websites?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">Yes. TUPS provides website design and development services for schools, businesses, organisations and personal brands. Explore <a href="/services/web-design/">website design and development</a>.</div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button">What does the graphics design service cover?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">The service includes visual design for branding, flyers, posters, announcements, promotional campaigns and other communication materials for schools and organisations. See our <a href="/services/graphics-design/">graphics design service</a>.</div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button">What is included in digital content creation?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">TUPS creates visual, written and social content to help schools and organisations communicate activities, announcements, services and campaigns. Learn about <a href="/services/content-creation/">digital content creation</a>.</div></div></div>
     <div class="faq-item"><button class="faq-question" type="button">How can my school enquire about TUPS services?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">Use the enquiry form on the Contact page or email tupstechnologies@gmail.com. Include your school name, the service you are interested in and a short description of your requirements.</div></div></div>
     <div class="faq-item"><button class="faq-question" type="button">How can my school access the TUPS applications?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">Use the application links on the relevant product pages to visit the TUPS School Management or TUPS CBT portal. You can also submit an enquiry to discuss your school's interest.</div></div></div>
-    <div class="faq-item"><button class="faq-question" type="button">How can I contact TUPS Technologies?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">Email tupstechnologies@gmail.com or use the enquiry form on the Contact page to send a message about a product or service.</div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button">How can I contact TUPS Technologies?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">Email tupstechnologies@gmail.com or use the enquiry form on the <a href="/contact/">Contact page</a> to send a message about a product or service.</div></div>
 
     <h2 class="faq-section-heading">TUPS School Management</h2>
     <div class="faq-item"><button class="faq-question" type="button">What school activities can TUPS School Management support?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">The available modules cover student information, attendance recording, fee and financial monitoring, result computation, digital result access, announcements and parent–teacher communication. <a href="/services/school-management/">Explore TUPS School Management</a>.</div></div></div>
-    <div class="faq-item"><button class="faq-question" type="button">Can parents access school information through TUPS School Management?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">Yes. The platform includes a parent-facing area for relevant student information, school updates, announcements and communication.</div></div></div>
-    <div class="faq-item"><button class="faq-question" type="button">Does TUPS School Management include attendance and result tools?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">Yes. Schools can record student arrival and departure, manage report-card templates and broadsheet records, and use the programmed result workflow.</div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button">Can parents access school information through TUPS School Management?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">Yes. The platform includes a parent-facing area for relevant student information, school updates, announcements and communication. See the <a href="/services/school-management/">School Management features</a>.</div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button">Does TUPS School Management include attendance and result tools?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">Yes. Schools can record student arrival and departure, manage report-card templates and broadsheet records, and use the programmed result workflow. Explore <a href="/services/school-management/">TUPS School Management</a>.</div></div></div>
     <div class="faq-item"><button class="faq-question" type="button">How can a school enquire about TUPS School Management?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">Use the application enquiry button on the <a href="/services/school-management/">School Management page</a> or visit the <a href="/contact/">Contact page</a> to send your school's interest to TUPS Technologies.</div></div></div>
     <div class="faq-item"><button class="faq-question" type="button">Where can I learn about TUPS CBT?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">Visit the <a href="/cbt/">TUPS CBT platform page</a> to learn about the separate computer-based examination solution.</div></div></div>
     <div class="faq-item"><button class="faq-question" type="button">What is TUPS School Management?<i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><div class="faq-answer-inner">It is a web-based school management platform that helps Nigerian schools organise student information, attendance, school fee records, academic results and communication.</div></div></div>
