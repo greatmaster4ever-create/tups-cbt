@@ -894,6 +894,10 @@ const pages = {
           <input name="email" type="email" maxlength="254" autocomplete="email">
         </label>
       </div>
+      <label class="testimonial-photo-label">Profile photo (optional)
+        <input name="photo" type="file" accept="image/jpeg,image/png,image/webp">
+        <small>JPG, PNG or WebP · Maximum 3 MB. Your photo is reviewed before it can appear publicly.</small>
+      </label>
       <label class="testimonial-comment-label">Your testimonial <span aria-hidden="true">*</span>
         <textarea name="testimonial" rows="5" minlength="20" maxlength="2000" required placeholder="Tell us about your experience with TUPS..."></textarea>
       </label>
