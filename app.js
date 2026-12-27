@@ -1999,8 +1999,8 @@ const SEO_ROUTE_CONFIG = {
   },
   "school-management": {
     "path": "/services/school-management/",
-    "title": "TUPS School Management Software for Nigerian Schools",
-    "description": "TUPS School Management is school management software for Nigerian schools, supporting student records, attendance, school fees, financial monitoring, result computation and parent–teacher communication.",
+    "title": "School Management Software in Nigeria | TUPS Technologies",
+    "description": "TUPS School Management is a school management system for Nigerian schools, with tools for student records, attendance, school fees, results and parent–teacher communication.",
     "image": "/images/mobile.jpg"
   },
   "web-design": {
