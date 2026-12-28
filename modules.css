@@ -4236,3 +4236,9 @@ input:checked
   .student-past-questions-actions { align-items: stretch; flex-direction: column; }
   .student-past-questions-primary, .student-past-questions-secondary { width: 100%; }
 }
+
+
+/* TUPS STUDENT ZONE — PAST QUESTIONS RETURN LINK */
+.student-past-questions-topbar { display: flex; justify-content: flex-start; margin-bottom: 18px; }
+.student-past-questions-back { display: inline-flex; align-items: center; gap: 9px; min-height: 40px; padding: 9px 14px; border: 1px solid #d5e0e5; border-radius: 7px; background: #fff; color: #34505c; font: inherit; font-size: .84rem; font-weight: 700; cursor: pointer; }
+.student-past-questions-back:hover { border-color: #0098bd; color: #007d9b; }
