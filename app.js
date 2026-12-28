@@ -2199,6 +2199,63 @@ schoolButtons.forEach(button => {
 
 });
 /* =========================================================
+   TUPS PLAY ZONE — EXTERNAL GAME EMBEDS
+========================================================= */
+
+const TUPS_PLAY_ZONE_GAMES = {
+  puzzles: { title: "Puzzle Games", url: "https://teentrust.ng/quiz/", icon: "fa-puzzle-piece", description: "Explore puzzles and brain challenges." },
+  "word-games": { title: "Word Games", url: "https://teentrust.ng/quiz/", icon: "fa-font", description: "Play word games and vocabulary challenges." },
+  scrabble: { title: "Scrabble", url: "https://playscrabble.com/", icon: "fa-spell-check", description: "Play Scrabble online." },
+  chess: { title: "Chess", url: "https://chesstempo.com/play-chess-online/", icon: "fa-chess-knight", description: "Play chess online." }
+};
+
+function renderPlayZoneMenu() {
+  if (!contentArea) return;
+  const gameCards = Object.entries(TUPS_PLAY_ZONE_GAMES).map(([key, game]) => `
+    <button type="button" class="play-zone-launch-card" data-game="${key}">
+      <span class="play-zone-launch-icon"><i class="fa-solid ${game.icon}"></i></span>
+      <span class="play-zone-launch-copy"><strong>${game.title}</strong><small>${game.description}</small></span>
+      <i class="fa-solid fa-arrow-right play-zone-launch-arrow"></i>
+    </button>
+  `).join("");
+  contentArea.innerHTML = `
+    <section class="content-page play-zone-page">
+      <header class="play-zone-page-header">
+        <span class="play-zone-page-icon"><i class="fa-solid fa-gamepad"></i></span>
+        <div><h2>TUPS Play Zone</h2><p>Choose a game to open it inside this TUPS content area.</p></div>
+      </header>
+      <div class="play-zone-launch-grid">${gameCards}</div>
+    </section>
+  `;
+}
+
+function renderPlayZoneGame(gameKey) {
+  if (!contentArea) return;
+  const game = TUPS_PLAY_ZONE_GAMES[gameKey];
+  if (!game) return;
+  contentArea.innerHTML = `
+    <section class="content-page play-zone-page">
+      <div class="play-zone-toolbar">
+        <button type="button" class="play-zone-back-button" data-games-back><i class="fa-solid fa-arrow-left"></i> Back to Play Zone</button>
+        <div class="play-zone-current-game"><i class="fa-solid ${game.icon}"></i><h2>${game.title}</h2></div>
+      </div>
+      <div class="play-zone-embed-shell">
+        <iframe class="play-zone-iframe" src="${game.url}" title="${game.title} — TUPS Play Zone" loading="eager" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; autoplay; gamepad" allowfullscreen></iframe>
+      </div>
+      <p class="play-zone-embed-note">This game is provided by an external website. If it does not display here, the provider may restrict iframe embedding; we will check for a compatible alternative before changing the card to open in a new tab.</p>
+    </section>
+  `;
+}
+
+document.addEventListener("click", function (event) {
+  const gameButton = event.target.closest("[data-game]");
+  if (gameButton) { event.preventDefault(); renderPlayZoneGame(gameButton.dataset.game); return; }
+  const backButton = event.target.closest("[data-games-back]");
+  if (backButton) { event.preventDefault(); renderPlayZoneMenu(); }
+});
+
+
+/* =========================================================
    TUPS EDUCATION HUB MODULE EVENTS
 ========================================================= */
 
@@ -2218,12 +2275,23 @@ if (
   hubName !== "news" &&
   hubName !== "gist" &&
   hubName !== "timetable" &&
-  hubName !== "teacher-resources"
+  hubName !== "teacher-resources" &&
+  hubName !== "games" &&
+  hubName !== "cbt-practice"
 ) return;
 
     event.preventDefault();
 
+    if (hubName === "cbt-practice") {
+      window.open("https://teentrust.ng/cbt/", "_blank", "noopener,noreferrer");
+      return;
+    }
+
     try {
+      if (hubName === "games") {
+        renderPlayZoneMenu();
+        return;
+      }
 
       if (hubName === "news") {
 
