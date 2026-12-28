@@ -2272,18 +2272,30 @@ document.addEventListener(
   hubButton.dataset.hub;
 
 if (
+  hubName === "student-resources" &&
+  hubButton.textContent.trim() !== "Past Questions"
+) return;
+
+if (
   hubName !== "news" &&
   hubName !== "gist" &&
   hubName !== "timetable" &&
   hubName !== "teacher-resources" &&
   hubName !== "games" &&
-  hubName !== "cbt-practice"
+  hubName !== "cbt-practice" &&
+  hubName !== "student-resources"
 ) return;
 
     event.preventDefault();
 
     if (hubName === "cbt-practice") {
       window.open("https://teentrust.ng/cbt/", "_blank", "noopener,noreferrer");
+      return;
+    }
+
+    if (hubName === "student-resources") {
+      const module = await import("./student-resources.js?v=20261227-jamb-waec");
+      module.loadStudentPastQuestions();
       return;
     }
 
