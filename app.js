@@ -2206,7 +2206,7 @@ const TUPS_PLAY_ZONE_GAMES = {
   puzzles: { title: "Puzzle Games", url: "https://teentrust.ng/quiz/", icon: "fa-puzzle-piece", description: "Explore puzzles and brain challenges." },
   "word-games": { title: "Word Games", url: "https://teentrust.ng/quiz/", icon: "fa-font", description: "Play word games and vocabulary challenges." },
   scrabble: { title: "Scrabble", url: "https://playscrabble.com/", icon: "fa-spell-check", description: "Play Scrabble online." },
-  chess: { title: "Chess", url: "https://chesstempo.com/play-chess-online/", icon: "fa-chess-knight", description: "Play chess online." }
+  chess: { title: "Chess", url: "https://localchess.online/embed/", icon: "fa-chess-knight", description: "Play chess online." }
 };
 
 function renderPlayZoneMenu() {
