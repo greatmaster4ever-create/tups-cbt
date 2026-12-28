@@ -4140,7 +4140,9 @@ input:checked
 
 }
 
-/* TUPS PLAY ZONE — EMBEDDED GAME VIEW */
+/* =========================================================
+   TUPS PLAY ZONE — EMBEDDED GAME VIEW
+========================================================= */
 .play-zone-page { width: 100%; max-width: 1250px; margin: 0 auto; }
 .play-zone-page-header, .play-zone-current-game { display: flex; align-items: center; gap: 13px; }
 .play-zone-page-header { margin-bottom: 22px; }
