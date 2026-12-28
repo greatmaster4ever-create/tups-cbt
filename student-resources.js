@@ -132,3 +132,5 @@ function loadStudentPastQuestions() {
 
   renderJambPanel();
 }
+
+export { loadStudentPastQuestions };
