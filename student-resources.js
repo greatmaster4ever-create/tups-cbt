@@ -22,7 +22,7 @@ function loadStudentPastQuestions() {
   contentArea.innerHTML = `
     <section class="content-page student-past-questions-page">
       <div class="student-past-questions-topbar">
-        <button type="button" class="student-past-questions-back" data-page="home">
+        <button type="button" class="student-past-questions-back" id="student-back-to-tups">
           <i class="fa-solid fa-arrow-left"></i>
           Back to TUPS
         </button>
@@ -56,6 +56,15 @@ function loadStudentPastQuestions() {
 
   const panel = contentArea.querySelector("#student-past-questions-panel");
   if (!panel) return;
+
+  const backButton = contentArea.querySelector("#student-back-to-tups");
+  if (backButton) {
+    backButton.addEventListener("click", () => {
+      const homeButton = document.querySelector('.nav-button[data-page="home"]');
+      if (homeButton) homeButton.click();
+      else window.location.assign("/");
+    });
+  }
 
   function renderJambPanel() {
     panel.innerHTML = `
