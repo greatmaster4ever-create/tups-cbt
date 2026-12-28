@@ -13,27 +13,17 @@ const JAMB_PAST_QUESTION_SUBJECTS = [
   { name: "Accounting", slug: "account", lastYear: 2023 },
   { name: "Geography", slug: "geography", lastYear: 2021 },
   { name: "Economics", slug: "economics", lastYear: 2023 },
-  { name: "Commerce", slug: "commerce", lastYear: 2022 },
   { name: "Government", slug: "government", lastYear: 2022 },
-  { name: "Literature in English", slug: "literature", lastYear: 2022 }
+  { name: "Literature in English", slug: "literature", lastYear: 2022 },
+  { name: "Christian Religious Studies (CRS)", slug: "crs", lastYear: 2024 }
 ];
 
 const WAEC_PAST_QUESTION_SUBJECTS = [
-  { name: "Mathematics", url: "https://waeconline.org.ng/e-learning/Mathematics/mathsmain.html" },
+  { name: "Mathematics", url: "https://www.waeconline.org.ng/e-Learning/Mathematics/mathsmain.html" },
   { name: "English Language", url: "https://waeconline.org.ng/e-learning/English/Englmain.html" },
-  { name: "Biology", url: "https://waeconline.org.ng/e-learning/Biology/Biomain.html" },
+  { name: "Biology", url: "https://www.waeconline.org.ng/e-learning/Biology/Biomain.html" },
   { name: "Chemistry", url: "https://waeconline.org.ng/e-learning/Chemistry/chemmain.html" },
-  { name: "Physics", url: "https://waeconline.org.ng/e-learning/Physics/physmain.html" },
-  { name: "Agricultural Science", url: "https://waeconline.org.ng/e-learning/Agriculture/Agricmain.html" },
-  { name: "Financial Accounting", url: "https://waeconline.org.ng/e-learning/Financial/FAmain.html" },
-  { name: "Economics", url: "https://waeconline.org.ng/e-learning/Economics/econsmain.html" },
-  { name: "Geography", url: "https://waeconline.org.ng/e-learning/Geography/Geomain.html" },
-  { name: "Government", url: "https://waeconline.org.ng/e-learning/Government/Govtmain.html" },
-  { name: "Civic Education", url: "https://waeconline.org.ng/e-learning/Civic/Civicmain.html" },
-  { name: "Literature in English", url: "https://waeconline.org.ng/e-learning/Literature/litEmain.html" },
-  { name: "Hausa", url: "https://waeconline.org.ng/e-learning/Hausa/Hausamain.html" },
-  { name: "Igbo", url: "https://waeconline.org.ng/e-learning/Igbo/Igbomain.html" },
-  { name: "Yoruba", url: "https://waeconline.org.ng/e-learning/Yoruba/Yormain.html" }
+  { name: "Physics", url: "https://www.waeconline.org.ng/e-Learning/Physics/physmain.html" }
 ];
 
 function studentPastQuestionEscape(value) {
