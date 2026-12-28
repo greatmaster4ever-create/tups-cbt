@@ -112,6 +112,26 @@
 .tools-module {
     --module-bg: #f3f4f5;
     --module-accent: #343a40;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 150px;
+}
+
+
+/* Centre the single Timetable Generator action within the card. */
+
+.tools-module .hub-link-grid {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 14px 14px 18px;
+}
+
+.tools-module .hub-link-grid button {
+    width: auto;
+    min-width: 190px;
 }
 
 
