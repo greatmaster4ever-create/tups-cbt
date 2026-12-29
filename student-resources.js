@@ -167,7 +167,6 @@ function loadStudentPastQuestions() {
   renderCategory("nigerian");
 }
 
-export { loadStudentPastQuestions };
 
 
 /* =========================================================
