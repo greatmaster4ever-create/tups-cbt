@@ -974,12 +974,12 @@ const pages = {
   about: `
 <section class="content-page">
   <h1>About TUPS Technologies</h1>
-  <p>TUPS Technologies is a technology and digital services brand focused on building practical solutions for schools, organisations and businesses. Its work brings together school software, computer-based testing, website development, graphics design, digital content creation and school publicity.</p>
+  <p>TUPS Technologies is an independently owned technology and digital services company led by <strong>Achunonu Kelvin Obiajunwa</strong>, Owner and Lead Software Developer. The company builds practical solutions for schools, organisations and businesses, bringing together school management software, computer-based testing, website development, graphics design, digital content creation and school publicity.</p>
   <div class="developer-profile">
-    <div class="developer-photo"><img src="images/Obaino.webp" alt="Kelvin Obi, Lead Software Developer at TUPS Technologies" loading="lazy" decoding="async"></div>
+    <div class="developer-photo"><img src="images/Obaino.webp" alt="Achunonu Kelvin Obiajunwa, Owner and Lead Software Developer of TUPS Technologies" loading="lazy" decoding="async"></div>
     <div class="developer-text">
-      <h2>Kelvin Obi</h2><div class="developer-role">Lead Software Developer</div>
-      <p>Kelvin Obi is the lead software developer behind TUPS Technologies and the developer of the TUPS School Management ecosystem. His work focuses on creating practical digital systems that help schools organise administrative and academic processes through structured digital workflows.</p>
+      <h2>Achunonu Kelvin Obiajunwa</h2><div class="developer-role">Owner &amp; Lead Software Developer</div>
+      <p>Achunonu Kelvin Obiajunwa is the owner of TUPS Technologies and leads its software development work. Also known as Kelvin Obiajunwa and Kelvin Obi, he is responsible for developing the TUPS School Management ecosystem and focuses on creating practical digital systems that help schools organise administrative and academic processes through structured digital workflows.</p>
       <p>The TUPS School Management platform brings together areas such as student records, attendance, school fees, financial monitoring, result computation, digital results, announcements and parent–teacher communication. TUPS CBT extends the company's school technology work into browser-based computer examinations, with tools for school administrators, teachers and students.</p>
       <p>Alongside software development, TUPS Technologies provides website design, graphics design, content creation and digital advertising services. These services support schools and organisations that need both practical technology tools and clear ways to communicate their work.</p>
     </div>
