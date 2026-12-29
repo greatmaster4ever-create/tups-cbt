@@ -168,3 +168,108 @@ function loadStudentPastQuestions() {
 }
 
 export { loadStudentPastQuestions };
+
+
+/* =========================================================
+   TUPS STUDENT ZONE — AUTHENTIC STUDY MATERIALS DIRECTORY
+   External provider resources only. TUPS does not create,
+   reproduce, or host the learning materials listed here.
+========================================================= */
+
+function loadStudentStudyMaterials() {
+  const contentArea = document.getElementById("content-area");
+  if (!contentArea) return;
+
+  contentArea.innerHTML = `
+    <section class="content-page student-past-questions-page student-study-materials-page">
+      <div class="student-past-questions-topbar">
+        <button type="button" class="student-past-questions-back" id="student-study-materials-back">
+          <i class="fa-solid fa-arrow-left"></i> Back to TUPS
+        </button>
+      </div>
+
+      <header class="student-past-questions-header">
+        <span class="student-past-questions-icon"><i class="fa-solid fa-book-open-reader"></i></span>
+        <div>
+          <h2>Study Materials</h2>
+          <p>Access authentic learning materials from recognised education providers and original publishers.</p>
+        </div>
+      </header>
+
+      <section class="student-past-questions-panel" aria-labelledby="study-materials-nigeria-title">
+        <div class="student-past-questions-source-heading">
+          <div>
+            <span class="student-past-questions-source-tag">NIGERIAN CURRICULUM</span>
+            <h3 id="study-materials-nigeria-title">Nigeria Learning Passport</h3>
+            <p>A Federal Ministry of Education learning platform with JSS1–JSS3 and SSS1–SSS3 content. Its secondary education collection includes ministry-curated e-content and supplementary resources.</p>
+          </div>
+          <span class="student-past-questions-provider-mark official">FME</span>
+        </div>
+        <div class="student-past-questions-actions">
+          <a href="https://nlp.education.gov.ng/secondaryeducation.html" target="_blank" rel="noopener noreferrer" class="student-past-questions-primary">Explore Secondary Education Resources <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+        <p class="student-past-questions-source-note">Original provider: Nigeria Learning Passport — Federal Ministry of Education platform. Content and access are managed by the provider.</p>
+      </section>
+
+      <section class="student-past-questions-panel" aria-labelledby="study-materials-waec-title">
+        <div class="student-past-questions-source-heading">
+          <div>
+            <span class="student-past-questions-source-tag">OFFICIAL EXAMINATION-BODY RESOURCE</span>
+            <h3 id="study-materials-waec-title">WAEC e-Learning</h3>
+            <p>WAEC's subject-based e-learning toolkit provides learning resources for WAEC-approved subjects, including languages, sciences, mathematics, business and humanities.</p>
+          </div>
+          <span class="student-past-questions-provider-mark official">WAEC</span>
+        </div>
+        <div class="student-past-questions-actions">
+          <a href="https://www.waeconline.org.ng/e-learning/" target="_blank" rel="noopener noreferrer" class="student-past-questions-primary">Browse WAEC e-Learning Subjects <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+        <p class="student-past-questions-source-note">Original provider: The West African Examinations Council. Subject resources are hosted on WAEC's own website.</p>
+      </section>
+
+      <section class="student-past-questions-panel" aria-labelledby="study-materials-siyavula-title">
+        <div class="student-past-questions-source-heading">
+          <div>
+            <span class="student-past-questions-source-tag">FREE, OPEN TEXTBOOKS</span>
+            <h3 id="study-materials-siyavula-title">Siyavula Nigeria Open Textbooks</h3>
+            <p>Free, openly licensed Nigerian-curriculum Mathematics textbooks for JSS1, JSS2 and JSS3. Students can read the books online or download available formats.</p>
+          </div>
+          <span class="student-past-questions-provider-mark official">JSS 1–3</span>
+        </div>
+        <div class="student-past-questions-actions">
+          <a href="https://ng.siyavula.com/read" target="_blank" rel="noopener noreferrer" class="student-past-questions-primary">Browse JSS Mathematics Textbooks <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+        <p class="student-past-questions-source-note">Original provider: Siyavula. The provider publishes the books and states the applicable open licences on its catalogue.</p>
+      </section>
+
+      <section class="student-past-questions-panel" aria-labelledby="study-materials-khan-title">
+        <div class="student-past-questions-source-heading">
+          <div>
+            <span class="student-past-questions-source-tag">SUPPLEMENTARY INTERNATIONAL LEARNING</span>
+            <h3 id="study-materials-khan-title">Khan Academy</h3>
+            <p>A nonprofit learning platform offering free lessons, videos, articles and practice in Mathematics, Science, English language arts, computing, economics and other subjects.</p>
+          </div>
+          <span class="student-past-questions-provider-mark official">FREE</span>
+        </div>
+        <div class="student-past-questions-actions">
+          <a href="https://www.khanacademy.org/" target="_blank" rel="noopener noreferrer" class="student-past-questions-primary">Explore Khan Academy Courses <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+        <p class="student-past-questions-source-note">Original provider: Khan Academy, a nonprofit educational organisation. This is supplementary international content and is not presented as a replacement for the Nigerian curriculum.</p>
+      </section>
+
+      <div class="student-past-questions-notice">
+        <i class="fa-solid fa-circle-info"></i>
+        <p><strong>Authentic external resources only.</strong> TUPS does not write, generate, reproduce or host these materials. Each link opens the original provider in a new browser tab. Keep this TUPS tab open and use the Back to TUPS button whenever you want to return. Availability, account requirements, downloads and usage terms are controlled by each provider.</p>
+      </div>
+    </section>
+  `;
+
+  const backButton = contentArea.querySelector("#student-study-materials-back");
+  backButton?.addEventListener("click", () => {
+    const homeButton = document.querySelector('.nav-button[data-page="home"]');
+    if (homeButton) homeButton.click();
+    else window.location.assign("/");
+  });
+}
+
+
+export { loadStudentPastQuestions, loadStudentStudyMaterials };
