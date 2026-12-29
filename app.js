@@ -2271,9 +2271,11 @@ document.addEventListener(
     const hubName =
   hubButton.dataset.hub;
 
+const studentResourceAction = hubButton.textContent.trim();
+
 if (
   hubName === "student-resources" &&
-  hubButton.textContent.trim() !== "Past Questions"
+  !["Past Questions", "Study Materials"].includes(studentResourceAction)
 ) return;
 
 if (
@@ -2294,8 +2296,12 @@ if (
     }
 
     if (hubName === "student-resources") {
-      const module = await import("./student-resources.js?v=20261228-neco-sat-igcse");
-      module.loadStudentPastQuestions();
+      const module = await import("./student-resources.js?v=20261228-study-materials-1");
+      if (studentResourceAction === "Study Materials") {
+        module.loadStudentStudyMaterials();
+      } else {
+        module.loadStudentPastQuestions();
+      }
       return;
     }
 
