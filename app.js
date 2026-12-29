@@ -2294,7 +2294,7 @@ if (
     }
 
     if (hubName === "student-resources") {
-      const module = await import("./student-resources.js?v=20261228-external-links");
+      const module = await import("./student-resources.js?v=20261228-neco-sat-igcse");
       module.loadStudentPastQuestions();
       return;
     }
