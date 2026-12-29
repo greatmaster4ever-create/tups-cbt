@@ -271,4 +271,5 @@ function loadStudentStudyMaterials() {
   });
 }
 
-\nexport { loadStudentPastQuestions, loadStudentStudyMaterials };\n
+
+export { loadStudentPastQuestions, loadStudentStudyMaterials };
