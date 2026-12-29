@@ -4242,3 +4242,42 @@ input:checked
 .student-past-questions-topbar { display: flex; justify-content: flex-start; margin-bottom: 18px; }
 .student-past-questions-back { display: inline-flex; align-items: center; gap: 9px; min-height: 40px; padding: 9px 14px; border: 1px solid #d5e0e5; border-radius: 7px; background: #fff; color: #34505c; font: inherit; font-size: .84rem; font-weight: 700; cursor: pointer; }
 .student-past-questions-back:hover { border-color: #0098bd; color: #007d9b; }
+
+
+/* TUPS STUDENT ZONE — PAST QUESTIONS CATEGORY AND EXAM SELECTORS */
+.student-past-questions-exam-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+.student-past-questions-exam-tabs button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 39px;
+  padding: 9px 13px;
+  border: 1px solid #d5e0e5;
+  border-radius: 7px;
+  background: #fff;
+  color: #53636d;
+  font: inherit;
+  font-size: .82rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.student-past-questions-exam-tabs button.active {
+  border-color: #0098bd;
+  background: #edf9fc;
+  color: #007d9b;
+}
+.student-past-questions-exam-tabs button:focus-visible {
+  outline: 2px solid #0098bd;
+  outline-offset: 2px;
+}
+@media (max-width: 650px) {
+  .student-past-questions-exam-tabs button {
+    flex: 1 1 calc(50% - 8px);
+  }
+}
