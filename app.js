@@ -1938,71 +1938,40 @@ const pages = {
 ========================================================= */
 
 const schools = {
-
-
   "tender-lilies": {
-
     shortName: "TL",
-
     name: "Tender Lilies Royal Academy",
-
-    description:
-      "Tender Lilies Royal Academy is one of the schools in the TUPS partner network.",
-
-    message:
-      "School profile, activities, photographs, announcements and other information will be displayed here once the school content is supplied."
-
+    description: "Tender Lilies Royal Academy is one of the schools in the TUPS partner network.",
+    message: "School profile, activities, photographs, announcements and other information will be displayed here once the school content is supplied."
   },
-
-
   "angelite": {
-
     shortName: "AI",
-
     name: "Angelite International School",
-
-    description:
-      "Angelite International School is one of the schools in the TUPS partner network.",
-
-    message:
-      "School profile, activities, photographs, announcements and other information will be displayed here once the school content is supplied."
-
+    description: "Angelite International School is one of the schools in the TUPS partner network.",
+    message: "School profile, activities, photographs, announcements and other information will be displayed here once the school content is supplied."
   },
-
-
+  "childrens-world": {
+    shortName: "CWA",
+    name: "Children's World Academy",
+    logo: "images/cwa-school-logo.webp",
+    description: "Children's World Academy is one of the schools in the TUPS partner network.",
+    message: "School profile, activities, photographs, announcements and other information will be displayed here once the school content is supplied."
+  },
   "lead-british": {
-
     shortName: "LB",
-
     name: "Lead British International School",
-
     website: "https://www.lbis.org",
-
-    description:
-      "Lead British International School is one of the schools in the TUPS partner network.",
-
-    message:
-      "School profile, activities, photographs, announcements and other information will be displayed here once the school content is supplied."
-
+    description: "Lead British International School is one of the schools in the TUPS partner network.",
+    message: "School profile, activities, photographs, announcements and other information will be displayed here once the school content is supplied."
   },
-
-
-  "more-schools": {
-
-    shortName: "+",
-
-    name: "Our Partner Schools",
-
-    description:
-      "More partner schools will be added to the TUPS website progressively.",
-
-    message:
-      "School profiles, logos, activities and other information will be added as partner school content becomes available."
-
+  "premier-international": {
+    shortName: "PIS",
+    name: "Premier International School",
+    website: "https://www.premierinternationalschool.org",
+    description: "Premier International School is one of the schools in the TUPS partner network.",
+    message: "School profile, activities, photographs, announcements and other information will be displayed here once the school content is supplied."
   }
-
 };
-
 
 
 /* =========================================================
@@ -2190,8 +2159,20 @@ schoolButtons.forEach(button => {
     "click",
     function () {
 
-      const schoolId =
-        this.dataset.school;
+      const schoolId = this.dataset.school;
+
+      if (schoolId === "more-schools") {
+        const extraSchools = document.getElementById("additional-partner-schools");
+        const expanded = this.getAttribute("aria-expanded") === "true";
+        if (extraSchools) extraSchools.hidden = expanded;
+        this.setAttribute("aria-expanded", String(!expanded));
+        this.querySelector("span").textContent = expanded
+          ? "More Partner Schools"
+          : "Fewer Partner Schools";
+        const icon = this.querySelector(".school-logo-placeholder i");
+        if (icon) icon.className = expanded ? "fa-solid fa-plus" : "fa-solid fa-minus";
+        return;
+      }
 
       loadSchool(schoolId);
 
@@ -2463,9 +2444,7 @@ function loadSchool(schoolId) {
 
 
         <div class="large-school-logo">
-
-          ${school.shortName}
-
+          ${school.logo ? `<img src="${school.logo}" alt="${school.name} logo">` : school.shortName}
         </div>
 
 
