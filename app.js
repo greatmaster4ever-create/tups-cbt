@@ -270,7 +270,7 @@ const pages = {
 
                   <img
                     src="images/lbis_admission.jpg"
-                    alt="Tender Lilies Royal Academy - Inter-House Sports 2026"
+                    alt="Lead British International School - Admission in Progress"
                     loading="lazy"
                     decoding="async"
                   >
@@ -310,7 +310,7 @@ const pages = {
                 <div class="partner-school-info">
 
                   <h3>
-                    Partner School
+                    Premier International School
                   </h3>
 
                   <p>
@@ -1955,14 +1955,14 @@ const schools = {
   },
 
 
-  "tree-hill": {
+  "angelite": {
 
-    shortName: "TH",
+    shortName: "AI",
 
-    name: "Tree Hill Academy",
+    name: "Angelite International School",
 
     description:
-      "Tree Hill Academy is one of the schools in the TUPS partner network.",
+      "Angelite International School is one of the schools in the TUPS partner network.",
 
     message:
       "School profile, activities, photographs, announcements and other information will be displayed here once the school content is supplied."
@@ -1975,6 +1975,8 @@ const schools = {
     shortName: "LB",
 
     name: "Lead British International School",
+
+    website: "https://www.lbis.org",
 
     description:
       "Lead British International School is one of the schools in the TUPS partner network.",
@@ -2483,6 +2485,14 @@ function loadSchool(schoolId) {
       </div>
 
 
+
+      ${school.website ? `
+        <div class="school-website-action">
+          <a class="cta-button" href="${school.website}" target="_blank" rel="noopener noreferrer">
+            Visit School Website <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </div>
+      ` : ""}
 
       <div class="content-grid">
 
