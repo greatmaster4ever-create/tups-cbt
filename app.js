@@ -270,7 +270,7 @@ const pages = {
 
                   <img
                     src="images/lbis_admission.jpg"
-                    alt="Tender Lilies Royal Academy - Inter-House Sports 2026"
+                    alt="Lead British International School admission information"
                     loading="lazy"
                     decoding="async"
                   >
@@ -310,7 +310,7 @@ const pages = {
                 <div class="partner-school-info">
 
                   <h3>
-                    Partner School
+                    Premier International School
                   </h3>
 
                   <p>
