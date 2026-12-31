@@ -1945,6 +1945,7 @@ const schools = {
     message: "School profile, activities, photographs, announcements and other information will be displayed here once the school content is supplied."
   },
   "angelite": {
+    logo: "images/LOGO.jpeg",
     shortName: "AI",
     name: "Angelite International School",
     description: "Angelite International School is one of the schools in the TUPS partner network.",
@@ -1965,6 +1966,7 @@ const schools = {
     message: "School profile, activities, photographs, announcements and other information will be displayed here once the school content is supplied."
   },
   "premier-international": {
+    logo: "images/pis logo.jfif",
     shortName: "PIS",
     name: "Premier International School",
     website: "https://www.premierinternationalschool.org",
