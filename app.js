@@ -1961,6 +1961,7 @@ const schools = {
   "lead-british": {
     shortName: "LBIS",
     name: "Lead British International School",
+    logo: "images/lbis.jpg",
     website: "https://www.lbis.org",
     description: "Lead British International School is one of the schools in the TUPS partner network.",
     message: "School profile, activities, photographs, announcements and other information will be displayed here once the school content is supplied."
