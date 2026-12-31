@@ -270,7 +270,7 @@ const pages = {
 
                   <img
                     src="images/lbis_admission.jpg"
-                    alt="Lead British International School - Admission in Progress"
+                    alt="Tender Lilies Royal Academy - Inter-House Sports 2026"
                     loading="lazy"
                     decoding="async"
                   >
@@ -310,7 +310,7 @@ const pages = {
                 <div class="partner-school-info">
 
                   <h3>
-                    Premier International School
+                    Partner School
                   </h3>
 
                   <p>
@@ -1939,15 +1939,15 @@ const pages = {
 
 const schools = {
   "tender-lilies": {
-    shortName: "TL",
+    shortName: "TLRA",
     name: "Tender Lilies Royal Academy",
     description: "Tender Lilies Royal Academy is one of the schools in the TUPS partner network.",
     message: "School profile, activities, photographs, announcements and other information will be displayed here once the school content is supplied."
   },
   "angelite": {
-    logo: "images/LOGO.jpeg",
     shortName: "AI",
     name: "Angelite International School",
+    logo: "images/LOGO.jpeg",
     description: "Angelite International School is one of the schools in the TUPS partner network.",
     message: "School profile, activities, photographs, announcements and other information will be displayed here once the school content is supplied."
   },
@@ -1959,16 +1959,16 @@ const schools = {
     message: "School profile, activities, photographs, announcements and other information will be displayed here once the school content is supplied."
   },
   "lead-british": {
-    shortName: "LB",
+    shortName: "LBIS",
     name: "Lead British International School",
     website: "https://www.lbis.org",
     description: "Lead British International School is one of the schools in the TUPS partner network.",
     message: "School profile, activities, photographs, announcements and other information will be displayed here once the school content is supplied."
   },
   "premier-international": {
-    logo: "images/pis logo.jfif",
     shortName: "PIS",
     name: "Premier International School",
+    logo: "images/pis logo.jfif",
     website: "https://www.premierinternationalschool.org",
     description: "Premier International School is one of the schools in the TUPS partner network.",
     message: "School profile, activities, photographs, announcements and other information will be displayed here once the school content is supplied."
@@ -2465,11 +2465,9 @@ function loadSchool(schoolId) {
 
       </div>
 
-
-
       ${school.website ? `
         <div class="school-website-action">
-          <a class="cta-button" href="${school.website}" target="_blank" rel="noopener noreferrer">
+          <a class="hub-more-button" href="${school.website}" target="_blank" rel="noopener noreferrer">
             Visit School Website <i class="fa-solid fa-arrow-up-right-from-square"></i>
           </a>
         </div>
