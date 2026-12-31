@@ -2401,69 +2401,26 @@ document
    LOAD SCHOOL
 ========================================================= */
 
+
 function loadSchool(schoolId) {
-
-
-  const school =
-    schools[schoolId];
-
-
+  const school = schools[schoolId];
   if (!school) return;
 
+  schoolButtons.forEach(button => button.classList.remove("active"));
+  const selectedSchool = document.querySelector('.school-item[data-school="' + schoolId + '"]');
+  if (selectedSchool) selectedSchool.classList.add("active");
+  navButtons.forEach(button => button.classList.remove("active"));
 
-  schoolButtons.forEach(button => {
-
-    button.classList.remove("active");
-
-  });
-
-
-  const selectedSchool =
-    document.querySelector(
-      `.school-item[data-school="${schoolId}"]`
-    );
-
-
-  if (selectedSchool) {
-
-    selectedSchool.classList.add("active");
-
-  }
-
-
-  navButtons.forEach(button => {
-
-    button.classList.remove("active");
-
-  });
-
+  const placeholder = "images/school-activity-placeholder.svg";
+  const galleryItems = [1, 2, 3, 4];
 
   contentArea.innerHTML = `
-
-    <section class="content-page">
-
-
+    <section class="content-page partner-school-profile">
       <div class="school-page-header">
-
-
         <div class="large-school-logo">
           ${school.logo ? `<img src="${school.logo}" alt="${school.name} logo">` : school.shortName}
         </div>
-
-
-        <div>
-
-          <h2>
-            ${school.name}
-          </h2>
-
-          <p>
-            ${school.description}
-          </p>
-
-        </div>
-
-
+        <div><h2>${school.name}</h2><p>${school.description}</p></div>
       </div>
 
       ${school.website ? `
@@ -2474,103 +2431,82 @@ function loadSchool(schoolId) {
         </div>
       ` : ""}
 
-      <div class="content-grid">
-
-
-        <article class="content-card">
-
-          <div class="card-icon">
-
-            <i class="fa-solid fa-school"></i>
-
-          </div>
-
-          <h3>
-            About the School
-          </h3>
-
-          <p>
-            ${school.message}
-          </p>
-
-        </article>
-
-
-
-        <article class="content-card">
-
-          <div class="card-icon">
-
-            <i class="fa-solid fa-calendar-days"></i>
-
-          </div>
-
-          <h3>
-            School Activities
-          </h3>
-
-          <p>
-            School activities, events and
-            important dates will appear here.
-          </p>
-
-        </article>
-
-
-
-        <article class="content-card">
-
-          <div class="card-icon">
-
-            <i class="fa-solid fa-bullhorn"></i>
-
-          </div>
-
-          <h3>
-            Latest News
-          </h3>
-
-          <p>
-            School announcements and news
-            will be displayed here.
-          </p>
-
-        </article>
-
-
-      </div>
-
-
-
-      <section class="cta-section">
-
-        <h3>
-          Powered by TUPS Technologies
-        </h3>
-
-        <p>
-          Smart technology supporting modern
-          school administration.
-        </p>
-
+      <section class="school-profile-section school-about-section">
+        <div class="school-profile-section-heading">
+          <span class="school-profile-section-icon"><i class="fa-solid fa-school"></i></span>
+          <h3>About ${school.name}</h3>
+        </div>
+        <div class="school-profile-about-card"><p>${school.message}</p></div>
       </section>
 
+      <section class="school-profile-section school-activities-section">
+        <div class="school-profile-section-heading">
+          <span class="school-profile-section-icon"><i class="fa-solid fa-images"></i></span>
+          <div><h3>School Activities</h3><p>Photos and highlights from school life will appear here.</p></div>
+        </div>
 
+        <div class="school-activity-gallery" aria-label="${school.name} activity photo gallery">
+          ${galleryItems.map(item => `
+            <figure class="school-activity-gallery-item">
+              <img src="${placeholder}" alt="School activity photo placeholder ${item}" loading="lazy" decoding="async">
+              <figcaption>Activity photo ${item} · Awaiting school photos</figcaption>
+            </figure>
+          `).join("")}
+        </div>
+
+        <div class="school-activity-carousel" data-school-carousel>
+          <div class="school-activity-carousel-heading">
+            <h4>Activity Photo Carousel</h4><span data-school-carousel-count>1 / 4</span>
+          </div>
+          <div class="school-activity-carousel-frame">
+            <button class="school-activity-carousel-control" type="button" data-school-carousel-prev aria-label="Previous activity photo"><i class="fa-solid fa-chevron-left"></i></button>
+            <figure class="school-activity-carousel-slide">
+              <img src="${placeholder}" alt="${school.name} activity photo placeholder 1" data-school-carousel-image>
+              <figcaption data-school-carousel-caption>Activity photo 1 · Awaiting school photos</figcaption>
+            </figure>
+            <button class="school-activity-carousel-control" type="button" data-school-carousel-next aria-label="Next activity photo"><i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+          <div class="school-activity-carousel-dots" aria-label="Choose activity photo">
+            ${galleryItems.map((item, index) => `
+              <button type="button" class="school-activity-carousel-dot${index === 0 ? " active" : ""}" data-school-carousel-dot="${index}" aria-label="Show activity photo ${item}" aria-pressed="${index === 0 ? "true" : "false"}"></button>
+            `).join("")}
+          </div>
+        </div>
+        <p class="school-gallery-placeholder-note"><i class="fa-regular fa-image"></i> These are temporary placeholders. They will be replaced with authentic photographs when you provide each school's images.</p>
+      </section>
+
+      <section class="cta-section">
+        <h3>Powered by TUPS Technologies</h3>
+        <p>Smart technology supporting modern school administration.</p>
+      </section>
     </section>
-
   `;
 
+  const carousel = contentArea.querySelector("[data-school-carousel]");
+  if (carousel) {
+    const image = carousel.querySelector("[data-school-carousel-image]");
+    const caption = carousel.querySelector("[data-school-carousel-caption]");
+    const count = carousel.querySelector("[data-school-carousel-count]");
+    const dots = Array.from(carousel.querySelectorAll("[data-school-carousel-dot]"));
+    let activeSlide = 0;
+    const showSlide = index => {
+      activeSlide = (index + galleryItems.length) % galleryItems.length;
+      image.alt = school.name + " activity photo placeholder " + (activeSlide + 1);
+      caption.textContent = "Activity photo " + (activeSlide + 1) + " · Awaiting school photos";
+      count.textContent = (activeSlide + 1) + " / " + galleryItems.length;
+      dots.forEach((dot, dotIndex) => {
+        const active = dotIndex === activeSlide;
+        dot.classList.toggle("active", active);
+        dot.setAttribute("aria-pressed", String(active));
+      });
+    };
+    carousel.querySelector("[data-school-carousel-prev]").addEventListener("click", () => showSlide(activeSlide - 1));
+    carousel.querySelector("[data-school-carousel-next]").addEventListener("click", () => showSlide(activeSlide + 1));
+    dots.forEach((dot, index) => dot.addEventListener("click", () => showSlide(index)));
+  }
 
-  window.scrollTo({
-
-    top: 0,
-
-    behavior: "smooth"
-
-  });
-
+  window.scrollTo({ top: 0, behavior: "smooth" });
 }
-
 
 
 /* =========================================================
