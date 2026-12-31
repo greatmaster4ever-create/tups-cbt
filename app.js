@@ -2425,7 +2425,7 @@ function loadSchool(schoolId) {
 
       ${school.website ? `
         <div class="school-website-action">
-          <a class="hub-more-button" href="${school.website}" target="_blank" rel="noopener noreferrer">
+          <a class="school-website-button" href="${school.website}" target="_blank" rel="noopener noreferrer">
             Visit School Website <i class="fa-solid fa-arrow-up-right-from-square"></i>
           </a>
         </div>
@@ -2448,7 +2448,7 @@ function loadSchool(schoolId) {
         <div class="school-activity-gallery" aria-label="${school.name} activity photo gallery">
           ${galleryItems.map(item => `
             <figure class="school-activity-gallery-item">
-              <img src="${placeholder}" alt="School activity photo placeholder ${item}" loading="lazy" decoding="async">
+              <button type="button" class="school-activity-image-open" aria-label="View activity photo ${item} full screen"><img src="${placeholder}" alt="School activity photo placeholder ${item}" loading="lazy" decoding="async"></button>
               <figcaption>Activity photo ${item} · Awaiting school photos</figcaption>
             </figure>
           `).join("")}
@@ -2461,7 +2461,7 @@ function loadSchool(schoolId) {
           <div class="school-activity-carousel-frame">
             <button class="school-activity-carousel-control" type="button" data-school-carousel-prev aria-label="Previous activity photo"><i class="fa-solid fa-chevron-left"></i></button>
             <figure class="school-activity-carousel-slide">
-              <img src="${placeholder}" alt="${school.name} activity photo placeholder 1" data-school-carousel-image>
+              <button type="button" class="school-activity-image-open school-carousel-image-open" aria-label="View activity photo full screen"><img src="${placeholder}" alt="${school.name} activity photo placeholder 1" data-school-carousel-image></button>
               <figcaption data-school-carousel-caption>Activity photo 1 · Awaiting school photos</figcaption>
             </figure>
             <button class="school-activity-carousel-control" type="button" data-school-carousel-next aria-label="Next activity photo"><i class="fa-solid fa-chevron-right"></i></button>
@@ -2481,6 +2481,36 @@ function loadSchool(schoolId) {
       </section>
     </section>
   `;
+
+
+  const openActivityLightbox = imageElement => {
+    if (!imageElement) return;
+    const overlay = document.createElement("div");
+    overlay.className = "school-activity-lightbox";
+    overlay.setAttribute("role", "dialog");
+    overlay.setAttribute("aria-modal", "true");
+    overlay.setAttribute("aria-label", "Full-screen school activity photo");
+    overlay.innerHTML = '<button type="button" class="school-activity-lightbox-close" aria-label="Close full-screen photo"><i class="fa-solid fa-xmark"></i></button><img class="school-activity-lightbox-image" alt=""><p class="school-activity-lightbox-caption"></p>';
+    const fullImage = overlay.querySelector(".school-activity-lightbox-image");
+    fullImage.src = imageElement.currentSrc || imageElement.src;
+    fullImage.alt = imageElement.alt;
+    overlay.querySelector(".school-activity-lightbox-caption").textContent = imageElement.alt;
+    const closeButton = overlay.querySelector(".school-activity-lightbox-close");
+    const onKeydown = event => { if (event.key === "Escape") closeLightbox(); };
+    const closeLightbox = () => {
+      overlay.remove();
+      document.removeEventListener("keydown", onKeydown);
+    };
+    closeButton.addEventListener("click", closeLightbox);
+    overlay.addEventListener("click", event => { if (event.target === overlay) closeLightbox(); });
+    document.addEventListener("keydown", onKeydown);
+    document.body.appendChild(overlay);
+    closeButton.focus();
+  };
+
+  contentArea.querySelectorAll(".school-activity-image-open").forEach(button => {
+    button.addEventListener("click", () => openActivityLightbox(button.querySelector("img")));
+  });
 
   const carousel = contentArea.querySelector("[data-school-carousel]");
   if (carousel) {
