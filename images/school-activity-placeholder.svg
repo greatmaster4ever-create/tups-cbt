@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">School activity photo placeholder</title>
+  <desc id="desc">Temporary neutral placeholder for a school activity photograph.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#edf3f7"/>
+      <stop offset="1" stop-color="#dce7ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="238" r="92" fill="#ffffff" opacity=".8"/>
+  <rect x="340" y="184" width="120" height="100" rx="13" fill="none" stroke="#66849a" stroke-width="12"/>
+  <circle cx="400" cy="234" r="27" fill="none" stroke="#66849a" stroke-width="11"/>
+  <path d="M355 184l18-25h54l18 25" fill="none" stroke="#66849a" stroke-width="11" stroke-linejoin="round"/>
+  <text x="400" y="390" text-anchor="middle" fill="#315f89" font-family="Arial,sans-serif" font-size="31" font-weight="700">SCHOOL ACTIVITY PHOTO</text>
+  <text x="400" y="435" text-anchor="middle" fill="#617987" font-family="Arial,sans-serif" font-size="23">Awaiting school photographs</text>
+</svg>
