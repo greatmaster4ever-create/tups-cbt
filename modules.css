@@ -4281,3 +4281,45 @@ input:checked
     flex: 1 1 calc(50% - 8px);
   }
 }
+
+
+/* Partner school logos and expandable school list */
+.partner-module .school-sidebar-logo {
+    display: block;
+    flex: 0 0 32px;
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    padding: 2px;
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 7px;
+}
+
+.partner-module .partner-schools-extra[hidden] {
+    display: none !important;
+}
+
+.partner-module .partner-schools-extra .school-item {
+    margin-left: 10px;
+    width: calc(100% - 10px);
+}
+
+.large-school-logo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.school-website-action {
+    margin: 0 0 22px;
+}
+
+.school-website-action .hub-more-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-decoration: none;
+}
